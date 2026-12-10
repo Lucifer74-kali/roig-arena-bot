@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icono pequeño de las notificaciones (entrada con una nota musical). El de la app está en mipmap/ic_launcher. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Fondo -->
+    <path android:fillColor="#F04B00"
+        android:pathData="M54,4a50,50 0,1 1,0 100a50,50 0,1 1,0 -100z" />
+    <!-- Entrada con muescas laterales -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M21,34h66v13.5a6.5,6.5 0,0 0,0 13v13.5h-66v-13.5a6.5,6.5 0,0 0,0 -13z" />
+    <!-- Línea de corte -->
+    <path android:strokeColor="#F04B00" android:strokeWidth="1.6" android:fillColor="#00000000"
+        android:pathData="M35,38v4M35,46v4M35,54v4M35,62v4M35,70v2" />
+    <!-- Nota musical (dos corcheas) -->
+    <path android:fillColor="#F04B00"
+        android:pathData="M52,44.5l14,-2.5v19a4.6,3.4 0,1 1,-2 -2.8v-11.4l-10,1.8v14.4a4.6,3.4 0,1 1,-2 -2.8z" />
+</vector>

@@ -1,0 +1,35 @@
+name: Reenviar aviso o resumen
+
+# - «reenviar»: vuelve a mandar a Telegram el aviso «¡YA A LA VENTA!» del próximo concierto a la venta (sirve para
+#   probar EntradasRoig en el móvil o en el PC).
+# - «estado»: resumen de los próximos conciertos y sus fechas de venta.
+# - «prueba»: mensaje de prueba.
+on:
+  workflow_dispatch:
+    inputs:
+      tipo:
+        description: "reenviar (aviso ¡YA A LA VENTA!), estado (resumen) o prueba"
+        type: choice
+        options: [reenviar, estado, prueba]
+        default: reenviar
+
+jobs:
+  reenviar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Enviar
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TIPO: ${{ github.event.inputs.tipo }}
+        run: |
+          case "$TIPO" in
+            estado) python roig_bot.py --status ;;
+            prueba) python roig_bot.py --test ;;
+            *) python roig_bot.py --reenviar ;;
+          esac

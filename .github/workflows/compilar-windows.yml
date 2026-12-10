@@ -1,0 +1,41 @@
+name: Compilar EntradasRoig (Windows)
+
+# Compila la app de escritorio EntradasRoig.exe y la publica en
+# https://github.com/Lucifer74-kali/roig-arena-bot/releases/download/windows/EntradasRoig.exe
+on:
+  push:
+    branches: [main]
+    paths: ["windows/**", "android/app/src/main/assets/auto.js", ".github/workflows/compilar-windows.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: compilar-windows
+  cancel-in-progress: true
+
+jobs:
+  exe:
+    runs-on: windows-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+
+      - name: Compilar
+        run: dotnet publish windows/EntradasRoig/EntradasRoig.csproj -c Release -o publicar
+
+      - name: Publicar el .exe
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ls -la publicar
+          gh release view windows >/dev/null 2>&1 || gh release create windows --target "$GITHUB_SHA" \
+            --title "App EntradasRoig (Windows)" \
+            --notes "Conciertos del Roig Arena. Descarga EntradasRoig.exe y ábrelo: se instala sola y crea el acceso directo en el escritorio."
+          gh release upload windows publicar/EntradasRoig.exe --clobber

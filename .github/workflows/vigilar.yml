@@ -1,0 +1,69 @@
+name: Vigilar entradas de los conciertos del Roig Arena
+
+# Bot «EntradasRoig Lucifer». Cada ejecución vigila durante casi 6 horas (comprueba cada minuto la
+# agenda de conciertos de roigarena.com) y, al terminar, se vuelve a lanzar sola. El «schedule» se queda
+# solo como respaldo para arrancarla si alguna vez se para.
+on:
+  schedule:
+    - cron: "17,47 * * * *"   # respaldo: si no hay ninguna en marcha, arranca una
+  workflow_dispatch:           # botón "Run workflow" para lanzarlo a mano
+
+permissions:
+  contents: write              # para guardar state.json en el repositorio
+  actions: write               # para volver a lanzarse sola al terminar
+
+concurrency:
+  group: vigilar
+  cancel-in-progress: false
+
+jobs:
+  vigilar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r requirements.txt
+
+      - name: Vigilar (cada minuto durante ~5 h 40 min)
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          REMINDER_MINUTES: "60"
+        run: |
+          git config user.name "roig-arena-bot"
+          git config user.email "roig-arena-bot@users.noreply.github.com"
+          fin=$(( $(date +%s) + 340*60 ))
+          while [ "$(date +%s)" -lt "$fin" ]; do
+            inicio=$(date +%s)
+            python roig_bot.py || echo "Error en la comprobación; sigo"
+            if [ -n "$(git status --porcelain state.json)" ]; then
+              git add state.json
+              git commit -q -m "Roig Arena: actualizar estado"
+              for i in 1 2 3 4 5; do
+                git pull -q --rebase origin main && git push -q origin HEAD:main && break
+                sleep 5
+              done
+            fi
+            # Una comprobación por minuto: se espera lo que falte para completar 60 s desde que empezó esta.
+            espera=$(( 60 - ($(date +%s) - inicio) ))
+            if [ "$espera" -gt 0 ]; then sleep "$espera"; fi
+          done
+
+  # Va en un trabajo aparte (con su propia máquina) para que se relance también cuando GitHub pierde
+  # la conexión con la máquina del vigilante. Si la cancelas a mano, no se vuelve a lanzar.
+  relanzar:
+    needs: vigilar
+    if: ${{ always() && needs.vigilar.result != 'cancelled' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Volver a lanzarse
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ "${{ needs.vigilar.result }}" = "success" ] || sleep 30
+          gh api -X POST "repos/${{ github.repository }}/actions/workflows/vigilar.yml/dispatches" -f ref=main

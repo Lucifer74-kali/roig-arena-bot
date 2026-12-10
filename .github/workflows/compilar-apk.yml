@@ -1,0 +1,65 @@
+name: Compilar APK EntradasRoig
+
+# Compila la app «EntradasRoig» para Android y la publica en
+# https://github.com/Lucifer74-kali/roig-arena-bot/releases/download/apk/EntradasRoig.apk
+on:
+  push:
+    branches: [main]
+    paths: ["android/**", ".github/workflows/compilar-apk.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: compilar-apk
+  cancel-in-progress: true
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.9"
+
+      # Siempre la misma clave de firma: así cada versión nueva se instala encima de la anterior.
+      - name: Recuperar la clave de firma
+        uses: actions/cache@v4
+        with:
+          path: ~/firma-roig
+          key: apk-firma-roig-v1
+
+      - name: Crear la clave de firma (solo la primera vez)
+        run: |
+          mkdir -p ~/firma-roig
+          if [ ! -f ~/firma-roig/roig.jks ]; then
+            openssl rand -hex 24 | tr -d '\n' > ~/firma-roig/pass
+            keytool -genkeypair -keystore ~/firma-roig/roig.jks -alias entradasroig -keyalg RSA -keysize 2048 \
+              -validity 10000 -storepass "$(cat ~/firma-roig/pass)" -keypass "$(cat ~/firma-roig/pass)" \
+              -dname "CN=EntradasRoig, O=Lucifer74, C=ES"
+          fi
+
+      - name: Compilar
+        run: |
+          export KEYSTORE_FILE="$HOME/firma-roig/roig.jks"
+          export KEYSTORE_PASSWORD="$(cat ~/firma-roig/pass)"
+          gradle -p android assembleRelease --no-daemon --stacktrace
+
+      - name: Publicar el APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp android/app/build/outputs/apk/release/app-release.apk EntradasRoig.apk
+          gh release view apk >/dev/null 2>&1 || gh release create apk --target "$GITHUB_SHA" \
+            --title "App EntradasRoig (Android)" \
+            --notes "Conciertos del Roig Arena. Descarga EntradasRoig.apk desde el móvil e instálala. Cada cambio en la app sustituye este archivo."
+          gh release upload apk EntradasRoig.apk --clobber
