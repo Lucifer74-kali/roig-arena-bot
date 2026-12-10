@@ -1,0 +1,824 @@
+{
+ "eventos": {
+  "012bf2ac-6d8a-4452-ab8a-aeb4c25e2f70": {
+   "agotado": false,
+   "inicio": "2027-01-22T20:00:00+00:00",
+   "venta": "2026-09-07T14:30:00+00:00",
+   "venta_hora": false
+  },
+  "02deb927-f4e2-4832-8576-2d2f7281da34": {
+   "agotado": false,
+   "inicio": "2027-03-14T20:00:00+00:00",
+   "venta": "2026-09-11T08:00:00+00:00",
+   "venta_hora": false
+  },
+  "05a8a406-8e5c-4366-98ee-e3adc79b97cf": {
+   "agotado": true,
+   "inicio": "2027-01-23T20:00:00+00:00",
+   "venta": "2026-06-11T10:00:00+00:00",
+   "venta_hora": false
+  },
+  "0a4d7e06-ddad-47ff-aa72-f4b8a2b18da1": {
+   "agotado": false,
+   "inicio": "2027-04-09T19:00:00+00:00",
+   "venta": "2026-11-16T11:00:00+00:00",
+   "venta_hora": false
+  },
+  "0a9ccc81-6728-4404-a47a-01216917c0ba": {
+   "agotado": false,
+   "inicio": "2027-03-23T19:30:00+00:00",
+   "venta": "2026-05-26T08:00:00+00:00",
+   "venta_hora": false
+  },
+  "0ab78ede-b6a3-4604-bf4c-ad2ede98a1aa": {
+   "agotado": false,
+   "inicio": "2027-05-07T19:00:00+00:00",
+   "venta": "2026-11-25T19:00:00+00:00",
+   "venta_hora": false
+  },
+  "0ca60a8f-a25c-45c8-b115-6fbfe7ba4860": {
+   "agotado": false,
+   "inicio": "2027-01-09T20:00:00+00:00",
+   "venta": "2026-01-29T11:00:00+00:00",
+   "venta_hora": false
+  },
+  "0dc3f2ae-77fe-42a2-ba0c-afdf74864d09": {
+   "agotado": false,
+   "inicio": "2027-05-14T19:00:00+00:00",
+   "venta": "2026-11-27T11:00:00+00:00",
+   "venta_hora": false
+  },
+  "0ed8a480-b1c8-402c-b5aa-91fbc276aad5": {
+   "agotado": false,
+   "inicio": "2026-12-11T20:00:00+00:00",
+   "venta": "2026-09-01T08:00:00.700000+00:00",
+   "venta_hora": false
+  },
+  "174deb4d-d27d-46b1-8553-b51428503b1a": {
+   "agotado": false,
+   "inicio": "2027-04-24T19:00:00+00:00",
+   "venta": "2026-05-29T13:00:00+00:00",
+   "venta_hora": false
+  },
+  "17d101c0-b0ec-4fd2-ae1d-3864e417549e": {
+   "agotado": true,
+   "inicio": "2027-04-03T18:30:00+00:00",
+   "venta": "2026-06-05T10:00:00+00:00",
+   "venta_hora": true
+  },
+  "17fa2ad6-83ee-4880-8ec6-7eed8c2494fe": {
+   "agotado": false,
+   "inicio": "2027-02-12T20:00:00+00:00",
+   "venta": "2026-10-27T18:00:00+00:00",
+   "venta_hora": false
+  },
+  "196b3dc9-7be6-4e03-b435-5e7d08576e70": {
+   "agotado": false,
+   "inicio": "2026-12-16T19:30:00+00:00",
+   "venta": "2026-10-07T19:30:00+00:00",
+   "venta_hora": false
+  },
+  "19991eed-ab36-4705-84e9-fbff24385510": {
+   "agotado": false,
+   "inicio": "2027-01-02T19:00:00+00:00",
+   "venta": "2026-10-17T10:00:00+00:00",
+   "venta_hora": false
+  },
+  "1ac69970-f7ab-4172-9435-3f1d78c1b961": {
+   "agotado": false,
+   "inicio": "2026-12-18T17:00:00+00:00",
+   "venta": "2026-06-30T15:00:00+00:00",
+   "venta_hora": false
+  },
+  "1af75505-953c-489b-8c97-d353e91b3757": {
+   "agotado": false,
+   "inicio": "2027-06-05T18:00:00+00:00",
+   "venta": "2026-07-30T09:00:00+00:00",
+   "venta_hora": false
+  },
+  "236c909f-9a5d-4776-818d-2e51c50aa180": {
+   "agotado": false,
+   "inicio": "2026-12-13T19:30:00+00:00",
+   "venta": "2026-01-29T15:00:00+00:00",
+   "venta_hora": true
+  },
+  "26d59a19-a202-498c-80c4-8b49764fbc13": {
+   "agotado": false,
+   "inicio": "2027-05-19T19:00:00+00:00",
+   "venta": "2026-11-27T09:00:00+00:00",
+   "venta_hora": false
+  },
+  "27642591-5b88-4893-9f16-d44c5e071f85": {
+   "agotado": true,
+   "inicio": "2027-01-09T15:00:00+00:00",
+   "venta": "2026-09-10T16:00:00+00:00",
+   "venta_hora": false
+  },
+  "2d7c30af-c9f3-4407-b7dd-038f110ea23c": {
+   "agotado": false,
+   "inicio": "2027-01-28T20:00:00+00:00",
+   "venta": "2026-12-10T14:00:00+00:00",
+   "venta_hora": false
+  },
+  "2daf16a5-e0a2-42d6-97bc-6b1a9a556ffc": {
+   "agotado": false,
+   "inicio": "2027-05-08T19:30:00+00:00",
+   "venta": "2026-09-01T10:00:00+00:00",
+   "venta_hora": false
+  },
+  "2f2ad30e-a1e4-4eb7-b454-7af824e855f9": {
+   "agotado": false,
+   "inicio": "2027-11-27T19:30:00+00:00",
+   "venta": "2026-11-25T11:00:00+00:00",
+   "venta_hora": false
+  },
+  "317605f7-9f79-489a-9880-63d6f1b4dc2d": {
+   "agotado": false,
+   "inicio": "2027-04-17T19:00:00+00:00",
+   "venta": "2026-10-08T10:00:00+00:00",
+   "venta_hora": false
+  },
+  "357daf2d-4a89-4e0b-a1c5-d949022cb2ff": {
+   "agotado": false,
+   "inicio": "2027-01-24T19:30:00+00:00",
+   "venta": "2026-10-08T07:00:00+00:00",
+   "venta_hora": false
+  },
+  "37360882-53ad-4d20-b955-fc0c8106f924": {
+   "agotado": false,
+   "inicio": "2027-01-29T20:00:00+00:00",
+   "venta": "2026-06-25T08:00:00+00:00",
+   "venta_hora": false
+  },
+  "3913c37d-2c20-41f4-b3f6-57ad759a604f": {
+   "agotado": false,
+   "inicio": "2027-04-18T19:00:00+00:00",
+   "venta": "2026-10-27T18:00:00+00:00",
+   "venta_hora": false
+  },
+  "3be31436-87b4-4c33-bc48-5c3841ac2360": {
+   "agotado": false,
+   "inicio": "2027-01-02T16:00:00+00:00",
+   "venta": "2026-10-17T10:00:00+00:00",
+   "venta_hora": false
+  },
+  "3c52facd-434c-4445-8775-92291beb837e": {
+   "agotado": false,
+   "inicio": "2027-10-09T19:00:00+00:00",
+   "venta": "2026-10-07T10:00:00+00:00",
+   "venta_hora": false
+  },
+  "3e417345-e407-4193-9023-7b99144be99b": {
+   "agotado": false,
+   "inicio": "2026-12-10T20:00:00+00:00",
+   "venta": "2025-11-06T11:00:00+00:00",
+   "venta_hora": true
+  },
+  "3f1509ee-bba7-4a91-a9b7-17d81466bb13": {
+   "agotado": false,
+   "inicio": "2027-03-12T20:00:00+00:00",
+   "venta": "2026-12-03T09:00:00+00:00",
+   "venta_hora": false
+  },
+  "3fb54611-6cae-4d81-8234-a32d477fe1e5": {
+   "agotado": false,
+   "inicio": "2027-04-24T19:00:00+00:00",
+   "venta": "2026-11-20T14:00:00+00:00",
+   "venta_hora": false
+  },
+  "47907f2b-ab8d-4064-bf73-81574fadf814": {
+   "agotado": false,
+   "inicio": "2027-10-31T19:00:00+00:00",
+   "venta": "2026-03-09T20:30:00+00:00",
+   "venta_hora": true
+  },
+  "4c494560-a2bb-4985-8a97-666904ce7328": {
+   "agotado": false,
+   "inicio": "2026-12-11T20:00:00+00:00",
+   "venta": "2025-10-31T11:00:00+00:00",
+   "venta_hora": true
+  },
+  "4c6675a1-01d0-4517-b76e-1baa4680b962": {
+   "agotado": true,
+   "inicio": "2027-04-29T18:30:00+00:00",
+   "venta": "2026-10-15T10:00:00+00:00",
+   "venta_hora": true
+  },
+  "53b854a3-3cc7-4a6e-bac9-607eb526bcf5": {
+   "agotado": false,
+   "inicio": "2027-01-02T11:00:00+00:00",
+   "venta": "2026-10-22T13:00:00+00:00",
+   "venta_hora": false
+  },
+  "554a416b-afcb-49bb-9eb8-4eef1a901e96": {
+   "agotado": false,
+   "inicio": "2027-01-19T19:00:00+00:00",
+   "venta": "2026-03-04T16:00:00+00:00",
+   "venta_hora": true
+  },
+  "575004fb-2ff9-402a-ac33-a151d239d5d0": {
+   "agotado": false,
+   "inicio": "2027-04-16T19:00:00+00:00",
+   "venta": "2026-10-08T08:30:00+00:00",
+   "venta_hora": false
+  },
+  "5b1325a2-76fc-499d-8f18-57c2230ef6d8": {
+   "agotado": false,
+   "inicio": "2027-03-20T20:00:00+00:00",
+   "venta": "2026-11-27T11:00:00+00:00",
+   "venta_hora": false
+  },
+  "5ee96a3d-6ec7-41d9-88cc-8af01aa112a9": {
+   "agotado": false,
+   "inicio": "2027-02-04T23:00:00+00:00",
+   "venta": "2026-06-04T10:00:00+00:00",
+   "venta_hora": false
+  },
+  "5f3fcd2a-3285-4b53-9b2f-3345836bb164": {
+   "agotado": false,
+   "inicio": "2027-04-23T19:00:00+00:00",
+   "venta": "2026-10-16T10:00:00+00:00",
+   "venta_hora": false
+  },
+  "5fff2a90-2b6c-4ab7-98ce-b91334c67b2c": {
+   "agotado": false,
+   "inicio": "2027-01-16T20:00:00+00:00",
+   "venta": "2025-11-05T11:00:00+00:00",
+   "venta_hora": true
+  },
+  "60102c95-8a89-4b39-a999-1d9b59f0154e": {
+   "agotado": false,
+   "inicio": "2026-12-15T20:00:00+00:00",
+   "venta": "2026-07-24T08:00:00+00:00",
+   "venta_hora": true
+  },
+  "693c22e9-8a22-4e83-8530-4df8fc308def": {
+   "agotado": false,
+   "inicio": "2027-02-04T19:30:00+00:00",
+   "venta": "2026-05-31T18:00:00+00:00",
+   "venta_hora": true
+  },
+  "6ae6727f-4233-40c3-8df7-5652257f696c": {
+   "agotado": false,
+   "inicio": "2027-11-19T19:00:00+00:00",
+   "venta": "2026-12-04T09:00:00+00:00",
+   "venta_hora": true
+  },
+  "6e130be9-5876-4cd9-ac4d-29ffee43e0f6": {
+   "agotado": true,
+   "inicio": "2027-04-10T15:00:00+00:00",
+   "venta": "2026-10-21T09:00:00+00:00",
+   "venta_hora": false
+  },
+  "777d644a-7d55-4294-bdac-b6d657dd0b58": {
+   "agotado": false,
+   "inicio": "2027-04-02T19:00:00+00:00",
+   "venta": "2026-05-20T18:00:00+00:00",
+   "venta_hora": true
+  },
+  "7860f463-3988-46c0-908a-4ccfbd509828": {
+   "agotado": false,
+   "inicio": "2027-05-22T19:00:00+00:00",
+   "venta": "2026-10-08T11:00:00+00:00",
+   "venta_hora": false
+  },
+  "7876ea79-81e4-412f-a3ce-4c6df88808fb": {
+   "agotado": false,
+   "inicio": "2027-03-06T16:00:00+00:00",
+   "venta": "2026-11-04T11:00:00+00:00",
+   "venta_hora": false
+  },
+  "78d2fc7a-1c09-4b92-852c-ce1d02d6dfce": {
+   "agotado": false,
+   "inicio": "2027-03-04T18:00:00+00:00",
+   "venta": "2026-11-03T18:00:00+00:00",
+   "venta_hora": false
+  },
+  "7a790bb4-3bff-4ca5-b716-000d32a2f958": {
+   "agotado": false,
+   "inicio": "2027-02-13T19:30:00+00:00",
+   "venta": "2026-07-08T11:00:00+00:00",
+   "venta_hora": false
+  },
+  "7f24b031-53da-47f0-b2df-ce6c03f2690f": {
+   "agotado": true,
+   "inicio": "2027-05-10T18:00:00+00:00",
+   "venta": "2026-03-24T10:00:00+00:00",
+   "venta_hora": true
+  },
+  "7ff8fae5-d805-4402-a8db-fb207db7fa23": {
+   "agotado": false,
+   "inicio": "2027-03-06T21:00:00+00:00",
+   "venta": "2026-11-05T16:00:00+00:00",
+   "venta_hora": false
+  },
+  "802a9fee-cd5c-4db8-9f28-d802efa4ab7a": {
+   "agotado": false,
+   "inicio": "2027-05-01T19:00:00+00:00",
+   "venta": "2026-05-05T08:00:00+00:00",
+   "venta_hora": true
+  },
+  "80593c9b-629c-49be-a91c-f2cf1747a2f5": {
+   "agotado": true,
+   "inicio": "2027-05-22T19:00:00+00:00",
+   "venta": "2026-10-02T12:00:00+00:00",
+   "venta_hora": false
+  },
+  "855f117a-7fc1-41a2-9855-9cb1f3491e67": {
+   "agotado": true,
+   "inicio": "2027-01-30T19:00:00+00:00",
+   "venta": "2026-04-30T09:00:00+00:00",
+   "venta_hora": true
+  },
+  "891b3136-faf7-4269-ac31-6c543a379079": {
+   "agotado": false,
+   "inicio": "2027-05-23T19:00:00+00:00",
+   "venta": "2026-09-15T10:00:00+00:00",
+   "venta_hora": false
+  },
+  "8c357f0e-4507-4f40-9ea3-918b904e130a": {
+   "agotado": false,
+   "inicio": "2027-11-13T20:00:00+00:00",
+   "venta": "2026-11-13T11:00:00+00:00",
+   "venta_hora": false
+  },
+  "905c24eb-3166-4829-9b05-8492b2385e3a": {
+   "agotado": false,
+   "inicio": "2027-02-13T20:00:00+00:00",
+   "venta": "2026-10-06T10:00:00+00:00",
+   "venta_hora": false
+  },
+  "9486a487-43ab-4963-9fe4-6dd16a91ba05": {
+   "agotado": false,
+   "inicio": "2027-05-27T19:00:00+00:00",
+   "venta": "2026-09-30T14:00:00+00:00",
+   "venta_hora": true
+  },
+  "9862c58c-496b-4cb9-9653-632dc9a5989d": {
+   "agotado": true,
+   "inicio": "2027-04-30T08:00:00+00:00",
+   "venta": "2026-10-15T10:00:00+00:00",
+   "venta_hora": true
+  },
+  "9c8e1e6a-69e5-4870-bdbc-19ef5d74fb7f": {
+   "agotado": false,
+   "inicio": "2027-02-06T19:30:00+00:00",
+   "venta": "2026-06-12T10:00:00+00:00",
+   "venta_hora": false
+  },
+  "a075f57c-9d9e-4d01-af97-4ee9ed5ac25b": {
+   "agotado": false,
+   "inicio": "2027-05-23T18:30:00+00:00",
+   "venta": "2026-05-19T10:00:00+00:00",
+   "venta_hora": true
+  },
+  "a2652544-76ca-46e6-a1fe-35c717417b41": {
+   "agotado": false,
+   "inicio": "2027-04-09T18:30:00+00:00",
+   "venta": "2026-04-17T08:00:00+00:00",
+   "venta_hora": true
+  },
+  "a3f4fb56-cbbd-4d53-aa0c-6041e2c58df6": {
+   "agotado": false,
+   "inicio": "2027-01-14T19:30:00+00:00",
+   "venta": "2026-09-10T10:00:00+00:00",
+   "venta_hora": false
+  },
+  "a48fe225-fee8-44d9-8921-c0deaf9e742c": {
+   "agotado": false,
+   "inicio": "2027-10-15T19:00:00+00:00",
+   "venta": "2026-10-22T08:00:00+00:00",
+   "venta_hora": false
+  },
+  "a81049c5-0a07-463b-b6b8-5ea88b2af5d4": {
+   "agotado": false,
+   "inicio": "2027-11-26T21:00:00+00:00",
+   "venta": "2026-11-30T11:00:00+00:00",
+   "venta_hora": false
+  },
+  "af7d8981-3eff-4b39-b368-9f9520795b8c": {
+   "agotado": false,
+   "inicio": "2027-04-25T17:00:00+00:00",
+   "venta": "2026-10-08T08:00:00+00:00",
+   "venta_hora": false
+  },
+  "af9a6daa-7600-4ccd-83a5-9d9ffca793a8": {
+   "agotado": false,
+   "inicio": "2027-07-03T19:00:00+00:00",
+   "venta": "2026-10-28T11:00:00+00:00",
+   "venta_hora": false
+  },
+  "b3db264e-0dbd-4ab7-91eb-cba0a9068543": {
+   "agotado": true,
+   "inicio": "2027-01-16T20:00:00+00:00",
+   "venta": "2026-06-02T10:00:00+00:00",
+   "venta_hora": false
+  },
+  "b69799a9-e117-4bf1-a5dd-69526763f37c": {
+   "agotado": false,
+   "inicio": "2027-09-24T18:00:00+00:00",
+   "venta": "2026-09-25T08:00:00+00:00",
+   "venta_hora": true
+  },
+  "bcfe24a8-b0bc-4c5b-8c58-3ab9e4a6e2c5": {
+   "agotado": false,
+   "inicio": "2027-02-06T20:00:00+00:00",
+   "venta": "2026-09-01T18:00:00+00:00",
+   "venta_hora": false
+  },
+  "be259b4c-c5b7-4453-8e63-4a81f991eae8": {
+   "agotado": false,
+   "inicio": "2027-02-07T15:00:00+00:00",
+   "venta": "2026-12-04T13:00:00+00:00",
+   "venta_hora": false
+  },
+  "be39b221-90a6-405c-845b-7f81acd70e78": {
+   "agotado": false,
+   "inicio": "2027-01-22T23:00:00+00:00",
+   "venta": "2026-10-08T07:00:00+00:00",
+   "venta_hora": false
+  },
+  "bfbc2cce-3e2e-4838-be80-92acee722d26": {
+   "agotado": false,
+   "inicio": "2027-01-10T19:00:00+00:00",
+   "venta": "2026-08-07T10:00:00+00:00",
+   "venta_hora": false
+  },
+  "c00678f2-d6fd-479d-a14d-af4d6355315b": {
+   "agotado": true,
+   "inicio": "2026-12-12T19:30:00+00:00",
+   "venta": "2025-12-17T11:00:00+00:00",
+   "venta_hora": true
+  },
+  "c07cfa44-2c18-44c0-a6b7-bae2393652f3": {
+   "agotado": false,
+   "inicio": "2026-12-19T16:00:00+00:00",
+   "venta": "2026-08-27T19:30:00+00:00",
+   "venta_hora": false
+  },
+  "c671512f-64ce-4d46-8c2d-b48529114ab1": {
+   "agotado": false,
+   "inicio": "2027-01-01T18:30:00+00:00",
+   "venta": "2026-10-07T08:00:00+00:00",
+   "venta_hora": false
+  },
+  "ce08a772-d916-4015-98df-ca58bfe8418c": {
+   "agotado": false,
+   "inicio": "2027-06-21T18:30:00+00:00",
+   "venta": "2026-11-06T09:00:00+00:00",
+   "venta_hora": true
+  },
+  "d458a1f8-ab87-4ed5-8b5b-d64e27dbdd63": {
+   "agotado": false,
+   "inicio": "2027-05-21T19:00:00+00:00",
+   "venta": "2026-11-20T10:00:00+00:00",
+   "venta_hora": false
+  },
+  "d5b3340f-1736-4a35-b60c-0f0a0fbd03fa": {
+   "agotado": false,
+   "inicio": "2027-03-19T20:00:00+00:00",
+   "venta": "2026-10-30T09:00:00+00:00",
+   "venta_hora": false
+  },
+  "d7daf74b-6a11-4c6e-9891-a40b5c4706b9": {
+   "agotado": false,
+   "inicio": "2027-04-03T19:00:00+00:00",
+   "venta": "2026-11-17T16:00:00+00:00",
+   "venta_hora": false
+  },
+  "d85a4923-0dc5-4d37-8d38-31cd4e49186c": {
+   "agotado": true,
+   "inicio": "2027-03-13T20:00:00+00:00",
+   "venta": "2026-05-29T10:00:00+00:00",
+   "venta_hora": false
+  },
+  "d9513b50-6974-4cfc-a10c-72b3a424233d": {
+   "agotado": false,
+   "inicio": "2027-02-11T20:00:00+00:00",
+   "venta": "2026-10-20T10:00:00+00:00",
+   "venta_hora": false
+  },
+  "d9af6778-0e17-47e8-bbec-6bcf00fb61d6": {
+   "agotado": false,
+   "inicio": "2028-01-21T19:00:00+00:00",
+   "venta": "2026-11-10T09:00:00+00:00",
+   "venta_hora": false
+  },
+  "dae164d1-1655-4e97-b314-6a329144e86a": {
+   "agotado": false,
+   "inicio": "2027-05-08T16:00:00+00:00",
+   "venta": "2026-10-09T11:00:00+00:00",
+   "venta_hora": false
+  },
+  "dea56a67-84e8-4068-be57-1a61e7faf996": {
+   "agotado": true,
+   "inicio": "2027-04-14T19:00:00+00:00",
+   "venta": "2026-11-17T14:00:00+00:00",
+   "venta_hora": false
+  },
+  "e0457808-6018-4313-a91e-b0fe84dc4a5a": {
+   "agotado": false,
+   "inicio": "2027-12-19T20:00:00+00:00",
+   "venta": "2026-11-27T11:00:00+00:00",
+   "venta_hora": false
+  },
+  "e2175373-ec9e-4648-b6ed-0f336319dcaf": {
+   "agotado": false,
+   "inicio": "2028-04-26T18:30:00+00:00",
+   "venta": "2026-09-18T15:00:00+00:00",
+   "venta_hora": false
+  },
+  "e301bfdf-6e42-4588-9c48-040b2b61cce2": {
+   "agotado": false,
+   "inicio": "2027-02-26T20:00:00+00:00",
+   "venta": "2026-10-21T09:00:00+00:00",
+   "venta_hora": false
+  },
+  "e8f7dd92-d82f-4234-af99-7024fcd0a6a0": {
+   "agotado": false,
+   "inicio": "2027-12-10T20:30:00+00:00",
+   "venta": "2026-12-03T11:00:00+00:00",
+   "venta_hora": false
+  },
+  "e92901af-e85e-4e91-9675-bd8f03e1b120": {
+   "agotado": false,
+   "inicio": "2027-02-27T20:00:00+00:00",
+   "venta": "2026-07-09T10:00:00+00:00",
+   "venta_hora": false
+  },
+  "ebe365f2-04b1-43e9-b18b-5ad036cdda90": {
+   "agotado": true,
+   "inicio": "2027-04-28T18:30:00+00:00",
+   "venta": "2026-10-15T07:30:00+00:00",
+   "venta_hora": true
+  },
+  "ec3bb972-8545-4358-9031-a25f4317ca18": {
+   "agotado": false,
+   "inicio": "2027-05-15T19:00:00+00:00",
+   "venta": "2026-11-10T11:00:00.200000+00:00",
+   "venta_hora": false
+  },
+  "ef701dfd-0d12-470a-80b8-46ad0a84d6ff": {
+   "agotado": false,
+   "inicio": "2027-01-31T19:00:00+00:00",
+   "venta": "2026-07-13T19:30:00+00:00",
+   "venta_hora": true
+  },
+  "effd54bd-1d3f-4d89-9f97-fe4af10124cc": {
+   "agotado": false,
+   "inicio": "2026-12-12T20:00:00+00:00",
+   "venta": "2026-02-26T11:00:00+00:00",
+   "venta_hora": false
+  },
+  "f0a8d2d8-8a91-47ab-990c-a5ae19b1aa0a": {
+   "agotado": false,
+   "inicio": "2027-01-31T19:30:00+00:00",
+   "venta": "2026-06-16T09:30:00.900000+00:00",
+   "venta_hora": true
+  },
+  "f4e9008c-60bc-4e4d-a806-87cd35f98201": {
+   "agotado": true,
+   "inicio": "2027-01-15T19:30:00+00:00",
+   "venta": "2026-03-11T11:00:00+00:00",
+   "venta_hora": true
+  },
+  "f5916097-ffe0-41de-bcda-be3b4c146289": {
+   "agotado": false,
+   "inicio": "2027-03-05T18:00:00+00:00",
+   "venta": "2026-10-23T17:00:00+00:00",
+   "venta_hora": false
+  },
+  "f9c906b9-eaed-4f63-93b1-badfeb3afca0": {
+   "agotado": false,
+   "inicio": "2027-03-25T20:00:00+00:00",
+   "venta": "2026-11-19T15:00:00+00:00",
+   "venta_hora": false
+  },
+  "fb232061-1dae-4e5c-a2b5-b155e0790f7c": {
+   "agotado": false,
+   "inicio": "2027-01-20T19:00:00+00:00",
+   "venta": "2026-03-04T16:00:00+00:00",
+   "venta_hora": true
+  },
+  "fc696272-675d-4be9-8213-72bbb6a97535": {
+   "agotado": false,
+   "inicio": "2027-01-08T20:00:00+00:00",
+   "venta": "2026-07-14T17:00:00+00:00",
+   "venta_hora": true
+  },
+  "fef6cc94-7cc4-4268-967e-52e040706fc2": {
+   "agotado": false,
+   "inicio": "2027-11-27T20:00:00+00:00",
+   "venta": "2026-11-30T12:30:00+00:00",
+   "venta_hora": false
+  }
+ },
+ "heartbeat": "2026-12-10T20:47:42.127005+00:00",
+ "initialized": true,
+ "notified": [
+  "new|012bf2ac-6d8a-4452-ab8a-aeb4c25e2f70",
+  "new|02deb927-f4e2-4832-8576-2d2f7281da34",
+  "new|05a8a406-8e5c-4366-98ee-e3adc79b97cf",
+  "new|0a4d7e06-ddad-47ff-aa72-f4b8a2b18da1",
+  "new|0a9ccc81-6728-4404-a47a-01216917c0ba",
+  "new|0ab78ede-b6a3-4604-bf4c-ad2ede98a1aa",
+  "new|0ca60a8f-a25c-45c8-b115-6fbfe7ba4860",
+  "new|0dc3f2ae-77fe-42a2-ba0c-afdf74864d09",
+  "new|0ed8a480-b1c8-402c-b5aa-91fbc276aad5",
+  "new|174deb4d-d27d-46b1-8553-b51428503b1a",
+  "new|17d101c0-b0ec-4fd2-ae1d-3864e417549e",
+  "new|17fa2ad6-83ee-4880-8ec6-7eed8c2494fe",
+  "new|196b3dc9-7be6-4e03-b435-5e7d08576e70",
+  "new|19991eed-ab36-4705-84e9-fbff24385510",
+  "new|1ac69970-f7ab-4172-9435-3f1d78c1b961",
+  "new|1af75505-953c-489b-8c97-d353e91b3757",
+  "new|236c909f-9a5d-4776-818d-2e51c50aa180",
+  "new|26d59a19-a202-498c-80c4-8b49764fbc13",
+  "new|27642591-5b88-4893-9f16-d44c5e071f85",
+  "new|2d7c30af-c9f3-4407-b7dd-038f110ea23c",
+  "new|2daf16a5-e0a2-42d6-97bc-6b1a9a556ffc",
+  "new|2f2ad30e-a1e4-4eb7-b454-7af824e855f9",
+  "new|317605f7-9f79-489a-9880-63d6f1b4dc2d",
+  "new|357daf2d-4a89-4e0b-a1c5-d949022cb2ff",
+  "new|37360882-53ad-4d20-b955-fc0c8106f924",
+  "new|3913c37d-2c20-41f4-b3f6-57ad759a604f",
+  "new|3be31436-87b4-4c33-bc48-5c3841ac2360",
+  "new|3c52facd-434c-4445-8775-92291beb837e",
+  "new|3e417345-e407-4193-9023-7b99144be99b",
+  "new|3f1509ee-bba7-4a91-a9b7-17d81466bb13",
+  "new|3fb54611-6cae-4d81-8234-a32d477fe1e5",
+  "new|47907f2b-ab8d-4064-bf73-81574fadf814",
+  "new|4c494560-a2bb-4985-8a97-666904ce7328",
+  "new|4c6675a1-01d0-4517-b76e-1baa4680b962",
+  "new|53b854a3-3cc7-4a6e-bac9-607eb526bcf5",
+  "new|554a416b-afcb-49bb-9eb8-4eef1a901e96",
+  "new|575004fb-2ff9-402a-ac33-a151d239d5d0",
+  "new|5b1325a2-76fc-499d-8f18-57c2230ef6d8",
+  "new|5ee96a3d-6ec7-41d9-88cc-8af01aa112a9",
+  "new|5f3fcd2a-3285-4b53-9b2f-3345836bb164",
+  "new|5fff2a90-2b6c-4ab7-98ce-b91334c67b2c",
+  "new|60102c95-8a89-4b39-a999-1d9b59f0154e",
+  "new|693c22e9-8a22-4e83-8530-4df8fc308def",
+  "new|6ae6727f-4233-40c3-8df7-5652257f696c",
+  "new|6e130be9-5876-4cd9-ac4d-29ffee43e0f6",
+  "new|777d644a-7d55-4294-bdac-b6d657dd0b58",
+  "new|7860f463-3988-46c0-908a-4ccfbd509828",
+  "new|7876ea79-81e4-412f-a3ce-4c6df88808fb",
+  "new|78d2fc7a-1c09-4b92-852c-ce1d02d6dfce",
+  "new|7a790bb4-3bff-4ca5-b716-000d32a2f958",
+  "new|7f24b031-53da-47f0-b2df-ce6c03f2690f",
+  "new|7ff8fae5-d805-4402-a8db-fb207db7fa23",
+  "new|802a9fee-cd5c-4db8-9f28-d802efa4ab7a",
+  "new|80593c9b-629c-49be-a91c-f2cf1747a2f5",
+  "new|855f117a-7fc1-41a2-9855-9cb1f3491e67",
+  "new|891b3136-faf7-4269-ac31-6c543a379079",
+  "new|8c357f0e-4507-4f40-9ea3-918b904e130a",
+  "new|905c24eb-3166-4829-9b05-8492b2385e3a",
+  "new|9486a487-43ab-4963-9fe4-6dd16a91ba05",
+  "new|9862c58c-496b-4cb9-9653-632dc9a5989d",
+  "new|9c8e1e6a-69e5-4870-bdbc-19ef5d74fb7f",
+  "new|a075f57c-9d9e-4d01-af97-4ee9ed5ac25b",
+  "new|a2652544-76ca-46e6-a1fe-35c717417b41",
+  "new|a3f4fb56-cbbd-4d53-aa0c-6041e2c58df6",
+  "new|a48fe225-fee8-44d9-8921-c0deaf9e742c",
+  "new|a81049c5-0a07-463b-b6b8-5ea88b2af5d4",
+  "new|af7d8981-3eff-4b39-b368-9f9520795b8c",
+  "new|af9a6daa-7600-4ccd-83a5-9d9ffca793a8",
+  "new|b3db264e-0dbd-4ab7-91eb-cba0a9068543",
+  "new|b69799a9-e117-4bf1-a5dd-69526763f37c",
+  "new|bcfe24a8-b0bc-4c5b-8c58-3ab9e4a6e2c5",
+  "new|be259b4c-c5b7-4453-8e63-4a81f991eae8",
+  "new|be39b221-90a6-405c-845b-7f81acd70e78",
+  "new|bfbc2cce-3e2e-4838-be80-92acee722d26",
+  "new|c00678f2-d6fd-479d-a14d-af4d6355315b",
+  "new|c07cfa44-2c18-44c0-a6b7-bae2393652f3",
+  "new|c671512f-64ce-4d46-8c2d-b48529114ab1",
+  "new|ce08a772-d916-4015-98df-ca58bfe8418c",
+  "new|d458a1f8-ab87-4ed5-8b5b-d64e27dbdd63",
+  "new|d5b3340f-1736-4a35-b60c-0f0a0fbd03fa",
+  "new|d7daf74b-6a11-4c6e-9891-a40b5c4706b9",
+  "new|d85a4923-0dc5-4d37-8d38-31cd4e49186c",
+  "new|d9513b50-6974-4cfc-a10c-72b3a424233d",
+  "new|d9af6778-0e17-47e8-bbec-6bcf00fb61d6",
+  "new|dae164d1-1655-4e97-b314-6a329144e86a",
+  "new|dea56a67-84e8-4068-be57-1a61e7faf996",
+  "new|e0457808-6018-4313-a91e-b0fe84dc4a5a",
+  "new|e2175373-ec9e-4648-b6ed-0f336319dcaf",
+  "new|e301bfdf-6e42-4588-9c48-040b2b61cce2",
+  "new|e8f7dd92-d82f-4234-af99-7024fcd0a6a0",
+  "new|e92901af-e85e-4e91-9675-bd8f03e1b120",
+  "new|ebe365f2-04b1-43e9-b18b-5ad036cdda90",
+  "new|ec3bb972-8545-4358-9031-a25f4317ca18",
+  "new|ef701dfd-0d12-470a-80b8-46ad0a84d6ff",
+  "new|effd54bd-1d3f-4d89-9f97-fe4af10124cc",
+  "new|f0a8d2d8-8a91-47ab-990c-a5ae19b1aa0a",
+  "new|f4e9008c-60bc-4e4d-a806-87cd35f98201",
+  "new|f5916097-ffe0-41de-bcda-be3b4c146289",
+  "new|f9c906b9-eaed-4f63-93b1-badfeb3afca0",
+  "new|fb232061-1dae-4e5c-a2b5-b155e0790f7c",
+  "new|fc696272-675d-4be9-8213-72bbb6a97535",
+  "new|fef6cc94-7cc4-4268-967e-52e040706fc2",
+  "open|012bf2ac-6d8a-4452-ab8a-aeb4c25e2f70|2026-09-07T14:30:00+00:00",
+  "open|02deb927-f4e2-4832-8576-2d2f7281da34|2026-09-11T08:00:00+00:00",
+  "open|05a8a406-8e5c-4366-98ee-e3adc79b97cf|2026-06-11T10:00:00+00:00",
+  "open|0a4d7e06-ddad-47ff-aa72-f4b8a2b18da1|2026-11-16T11:00:00+00:00",
+  "open|0a9ccc81-6728-4404-a47a-01216917c0ba|2026-05-26T08:00:00+00:00",
+  "open|0ab78ede-b6a3-4604-bf4c-ad2ede98a1aa|2026-11-25T19:00:00+00:00",
+  "open|0ca60a8f-a25c-45c8-b115-6fbfe7ba4860|2026-01-29T11:00:00+00:00",
+  "open|0dc3f2ae-77fe-42a2-ba0c-afdf74864d09|2026-11-27T11:00:00+00:00",
+  "open|0ed8a480-b1c8-402c-b5aa-91fbc276aad5|2026-09-01T08:00:00.700000+00:00",
+  "open|174deb4d-d27d-46b1-8553-b51428503b1a|2026-05-29T13:00:00+00:00",
+  "open|17d101c0-b0ec-4fd2-ae1d-3864e417549e|2026-06-05T10:00:00+00:00",
+  "open|17fa2ad6-83ee-4880-8ec6-7eed8c2494fe|2026-10-27T18:00:00+00:00",
+  "open|196b3dc9-7be6-4e03-b435-5e7d08576e70|2026-10-07T19:30:00+00:00",
+  "open|19991eed-ab36-4705-84e9-fbff24385510|2026-10-17T10:00:00+00:00",
+  "open|1ac69970-f7ab-4172-9435-3f1d78c1b961|2026-06-30T15:00:00+00:00",
+  "open|1af75505-953c-489b-8c97-d353e91b3757|2026-07-30T09:00:00+00:00",
+  "open|236c909f-9a5d-4776-818d-2e51c50aa180|2026-01-29T15:00:00+00:00",
+  "open|26d59a19-a202-498c-80c4-8b49764fbc13|2026-11-27T09:00:00+00:00",
+  "open|27642591-5b88-4893-9f16-d44c5e071f85|2026-09-10T16:00:00+00:00",
+  "open|2d7c30af-c9f3-4407-b7dd-038f110ea23c|2026-12-10T14:00:00+00:00",
+  "open|2daf16a5-e0a2-42d6-97bc-6b1a9a556ffc|2026-09-01T10:00:00+00:00",
+  "open|2f2ad30e-a1e4-4eb7-b454-7af824e855f9|2026-11-25T11:00:00+00:00",
+  "open|317605f7-9f79-489a-9880-63d6f1b4dc2d|2026-10-08T10:00:00+00:00",
+  "open|357daf2d-4a89-4e0b-a1c5-d949022cb2ff|2026-10-08T07:00:00+00:00",
+  "open|37360882-53ad-4d20-b955-fc0c8106f924|2026-06-25T08:00:00+00:00",
+  "open|3913c37d-2c20-41f4-b3f6-57ad759a604f|2026-10-27T18:00:00+00:00",
+  "open|3be31436-87b4-4c33-bc48-5c3841ac2360|2026-10-17T10:00:00+00:00",
+  "open|3c52facd-434c-4445-8775-92291beb837e|2026-10-07T10:00:00+00:00",
+  "open|3e417345-e407-4193-9023-7b99144be99b|2025-11-06T11:00:00+00:00",
+  "open|3f1509ee-bba7-4a91-a9b7-17d81466bb13|2026-12-03T09:00:00+00:00",
+  "open|3fb54611-6cae-4d81-8234-a32d477fe1e5|2026-11-20T14:00:00+00:00",
+  "open|47907f2b-ab8d-4064-bf73-81574fadf814|2026-03-09T20:30:00+00:00",
+  "open|4c494560-a2bb-4985-8a97-666904ce7328|2025-10-31T11:00:00+00:00",
+  "open|4c6675a1-01d0-4517-b76e-1baa4680b962|2026-10-15T10:00:00+00:00",
+  "open|53b854a3-3cc7-4a6e-bac9-607eb526bcf5|2026-10-22T13:00:00+00:00",
+  "open|554a416b-afcb-49bb-9eb8-4eef1a901e96|2026-03-04T16:00:00+00:00",
+  "open|575004fb-2ff9-402a-ac33-a151d239d5d0|2026-10-08T08:30:00+00:00",
+  "open|5b1325a2-76fc-499d-8f18-57c2230ef6d8|2026-11-27T11:00:00+00:00",
+  "open|5ee96a3d-6ec7-41d9-88cc-8af01aa112a9|2026-06-04T10:00:00+00:00",
+  "open|5f3fcd2a-3285-4b53-9b2f-3345836bb164|2026-10-16T10:00:00+00:00",
+  "open|5fff2a90-2b6c-4ab7-98ce-b91334c67b2c|2025-11-05T11:00:00+00:00",
+  "open|60102c95-8a89-4b39-a999-1d9b59f0154e|2026-07-24T08:00:00+00:00",
+  "open|693c22e9-8a22-4e83-8530-4df8fc308def|2026-05-31T18:00:00+00:00",
+  "open|6ae6727f-4233-40c3-8df7-5652257f696c|2026-12-04T09:00:00+00:00",
+  "open|6e130be9-5876-4cd9-ac4d-29ffee43e0f6|2026-10-21T09:00:00+00:00",
+  "open|777d644a-7d55-4294-bdac-b6d657dd0b58|2026-05-20T18:00:00+00:00",
+  "open|7860f463-3988-46c0-908a-4ccfbd509828|2026-10-08T11:00:00+00:00",
+  "open|7876ea79-81e4-412f-a3ce-4c6df88808fb|2026-11-04T11:00:00+00:00",
+  "open|78d2fc7a-1c09-4b92-852c-ce1d02d6dfce|2026-11-03T18:00:00+00:00",
+  "open|7a790bb4-3bff-4ca5-b716-000d32a2f958|2026-07-08T11:00:00+00:00",
+  "open|7f24b031-53da-47f0-b2df-ce6c03f2690f|2026-03-24T10:00:00+00:00",
+  "open|7ff8fae5-d805-4402-a8db-fb207db7fa23|2026-11-05T16:00:00+00:00",
+  "open|802a9fee-cd5c-4db8-9f28-d802efa4ab7a|2026-05-05T08:00:00+00:00",
+  "open|80593c9b-629c-49be-a91c-f2cf1747a2f5|2026-10-02T12:00:00+00:00",
+  "open|855f117a-7fc1-41a2-9855-9cb1f3491e67|2026-04-30T09:00:00+00:00",
+  "open|891b3136-faf7-4269-ac31-6c543a379079|2026-09-15T10:00:00+00:00",
+  "open|8c357f0e-4507-4f40-9ea3-918b904e130a|2026-11-13T11:00:00+00:00",
+  "open|905c24eb-3166-4829-9b05-8492b2385e3a|2026-10-06T10:00:00+00:00",
+  "open|9486a487-43ab-4963-9fe4-6dd16a91ba05|2026-09-30T14:00:00+00:00",
+  "open|9862c58c-496b-4cb9-9653-632dc9a5989d|2026-10-15T10:00:00+00:00",
+  "open|9c8e1e6a-69e5-4870-bdbc-19ef5d74fb7f|2026-06-12T10:00:00+00:00",
+  "open|a075f57c-9d9e-4d01-af97-4ee9ed5ac25b|2026-05-19T10:00:00+00:00",
+  "open|a2652544-76ca-46e6-a1fe-35c717417b41|2026-04-17T08:00:00+00:00",
+  "open|a3f4fb56-cbbd-4d53-aa0c-6041e2c58df6|2026-09-10T10:00:00+00:00",
+  "open|a48fe225-fee8-44d9-8921-c0deaf9e742c|2026-10-22T08:00:00+00:00",
+  "open|a81049c5-0a07-463b-b6b8-5ea88b2af5d4|2026-11-30T11:00:00+00:00",
+  "open|af7d8981-3eff-4b39-b368-9f9520795b8c|2026-10-08T08:00:00+00:00",
+  "open|af9a6daa-7600-4ccd-83a5-9d9ffca793a8|2026-10-28T11:00:00+00:00",
+  "open|b3db264e-0dbd-4ab7-91eb-cba0a9068543|2026-06-02T10:00:00+00:00",
+  "open|b69799a9-e117-4bf1-a5dd-69526763f37c|2026-09-25T08:00:00+00:00",
+  "open|bcfe24a8-b0bc-4c5b-8c58-3ab9e4a6e2c5|2026-09-01T18:00:00+00:00",
+  "open|be259b4c-c5b7-4453-8e63-4a81f991eae8|2026-12-04T13:00:00+00:00",
+  "open|be39b221-90a6-405c-845b-7f81acd70e78|2026-10-08T07:00:00+00:00",
+  "open|bfbc2cce-3e2e-4838-be80-92acee722d26|2026-08-07T10:00:00+00:00",
+  "open|c00678f2-d6fd-479d-a14d-af4d6355315b|2025-12-17T11:00:00+00:00",
+  "open|c07cfa44-2c18-44c0-a6b7-bae2393652f3|2026-08-27T19:30:00+00:00",
+  "open|c671512f-64ce-4d46-8c2d-b48529114ab1|2026-10-07T08:00:00+00:00",
+  "open|ce08a772-d916-4015-98df-ca58bfe8418c|2026-11-06T09:00:00+00:00",
+  "open|d458a1f8-ab87-4ed5-8b5b-d64e27dbdd63|2026-11-20T10:00:00+00:00",
+  "open|d5b3340f-1736-4a35-b60c-0f0a0fbd03fa|2026-10-30T09:00:00+00:00",
+  "open|d7daf74b-6a11-4c6e-9891-a40b5c4706b9|2026-11-17T16:00:00+00:00",
+  "open|d85a4923-0dc5-4d37-8d38-31cd4e49186c|2026-05-29T10:00:00+00:00",
+  "open|d9513b50-6974-4cfc-a10c-72b3a424233d|2026-10-20T10:00:00+00:00",
+  "open|d9af6778-0e17-47e8-bbec-6bcf00fb61d6|2026-11-10T09:00:00+00:00",
+  "open|dae164d1-1655-4e97-b314-6a329144e86a|2026-10-09T11:00:00+00:00",
+  "open|dea56a67-84e8-4068-be57-1a61e7faf996|2026-11-17T14:00:00+00:00",
+  "open|e0457808-6018-4313-a91e-b0fe84dc4a5a|2026-11-27T11:00:00+00:00",
+  "open|e2175373-ec9e-4648-b6ed-0f336319dcaf|2026-09-18T15:00:00+00:00",
+  "open|e301bfdf-6e42-4588-9c48-040b2b61cce2|2026-10-21T09:00:00+00:00",
+  "open|e8f7dd92-d82f-4234-af99-7024fcd0a6a0|2026-12-03T11:00:00+00:00",
+  "open|e92901af-e85e-4e91-9675-bd8f03e1b120|2026-07-09T10:00:00+00:00",
+  "open|ebe365f2-04b1-43e9-b18b-5ad036cdda90|2026-10-15T07:30:00+00:00",
+  "open|ec3bb972-8545-4358-9031-a25f4317ca18|2026-11-10T11:00:00.200000+00:00",
+  "open|ef701dfd-0d12-470a-80b8-46ad0a84d6ff|2026-07-13T19:30:00+00:00",
+  "open|effd54bd-1d3f-4d89-9f97-fe4af10124cc|2026-02-26T11:00:00+00:00",
+  "open|f0a8d2d8-8a91-47ab-990c-a5ae19b1aa0a|2026-06-16T09:30:00.900000+00:00",
+  "open|f4e9008c-60bc-4e4d-a806-87cd35f98201|2026-03-11T11:00:00+00:00",
+  "open|f5916097-ffe0-41de-bcda-be3b4c146289|2026-10-23T17:00:00+00:00",
+  "open|f9c906b9-eaed-4f63-93b1-badfeb3afca0|2026-11-19T15:00:00+00:00",
+  "open|fb232061-1dae-4e5c-a2b5-b155e0790f7c|2026-03-04T16:00:00+00:00",
+  "open|fc696272-675d-4be9-8213-72bbb6a97535|2026-07-14T17:00:00+00:00",
+  "open|fef6cc94-7cc4-4268-967e-52e040706fc2|2026-11-30T12:30:00+00:00"
+ ]
+}
