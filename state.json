@@ -36,6 +36,12 @@
    "venta": "2026-11-25T19:00:00+00:00",
    "venta_hora": false
   },
+  "0c4106e2-011c-4602-8991-daf4eabd66fd": {
+   "agotado": false,
+   "inicio": "2027-10-29T19:00:00+00:00",
+   "venta": "2026-12-16T11:00:00+00:00",
+   "venta_hora": false
+  },
   "0ca60a8f-a25c-45c8-b115-6fbfe7ba4860": {
    "agotado": false,
    "inicio": "2027-01-09T20:00:00+00:00",
@@ -616,12 +622,14 @@
  "heartbeat": "2026-12-10T20:47:42.127005+00:00",
  "initialized": true,
  "notified": [
+  "ann|0c4106e2-011c-4602-8991-daf4eabd66fd|2026-12-16T11:00:00+00:00",
   "new|012bf2ac-6d8a-4452-ab8a-aeb4c25e2f70",
   "new|02deb927-f4e2-4832-8576-2d2f7281da34",
   "new|05a8a406-8e5c-4366-98ee-e3adc79b97cf",
   "new|0a4d7e06-ddad-47ff-aa72-f4b8a2b18da1",
   "new|0a9ccc81-6728-4404-a47a-01216917c0ba",
   "new|0ab78ede-b6a3-4604-bf4c-ad2ede98a1aa",
+  "new|0c4106e2-011c-4602-8991-daf4eabd66fd",
   "new|0ca60a8f-a25c-45c8-b115-6fbfe7ba4860",
   "new|0dc3f2ae-77fe-42a2-ba0c-afdf74864d09",
   "new|0ed8a480-b1c8-402c-b5aa-91fbc276aad5",
