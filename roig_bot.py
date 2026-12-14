@@ -16,6 +16,7 @@ Avisos que manda:
   🟢 ¡YA A LA VENTA!  -> en el momento en que abre la venta (o cuando aparece un concierto que ya se vende)
   🔴 Agotado
   🔁 ¡VUELVE A HABER ENTRADAS!  -> con el enlace «Comprar»
+  🔄 Próximos conciertos: información actualizada (concierto nuevo o quitado, cambio de fecha o de venta)
 
 Uso:
   python roig_bot.py                 # una pasada (lo que hace GitHub Actions)
@@ -35,6 +36,7 @@ Variables de entorno:
 """
 
 import argparse
+import hashlib
 import html
 import json
 import math
@@ -399,6 +401,110 @@ def recoger(now, cache, forzar=False):
     return cache["eventos"], False
 
 
+# --------------------------------------------------------------------------- lista de próximos eventos
+# Cuando cambia la información de los próximos eventos (uno nuevo, uno que desaparece de la web, otra fecha u
+# hora del evento o de su venta), el bot manda «🔄 … información actualizada» con lo que ha cambiado y la lista
+# completa. Para no avisar por un fallo puntual de la web, el cambio tiene que verse en dos lecturas seguidas.
+# Las líneas de venta dejan de contar cuando la venta ya ha abierto (de eso ya avisa «¡YA A LA VENTA!»).
+
+def _fecha_lista(s):
+    try:
+        d = datetime.fromisoformat(str(s).replace("Z", "+00:00")) if s else None
+    except ValueError:
+        return None
+    return d.replace(tzinfo=timezone.utc) if d and not d.tzinfo else d
+
+
+def entrada_lista(nombre, fecha, lineas):
+    """Un evento de la lista: nombre, fecha (para quitarlo cuando pase) y líneas [(texto, caduca)].
+    El texto ya va escapado y sin etiquetas; «caduca» es cuándo deja de contar la línea (None = nunca)."""
+    return {"n": nombre, "f": fecha.isoformat() if fecha else "",
+            "l": [[t, c.isoformat() if c else ""] for t, c in lineas]}
+
+
+def lista_viva(lista, now):
+    """{id: (fecha, nombre, líneas vigentes)} sin los eventos ya pasados ni las líneas caducadas."""
+    out = {}
+    for k, e in (lista or {}).items():
+        f = _fecha_lista(e.get("f"))
+        if f and f <= now:
+            continue
+        vivas = []
+        for t, c in e.get("l", []):
+            fc = _fecha_lista(c)
+            if not c or (fc and fc > now):
+                vivas.append(t)
+        out[k] = (e.get("f") or "9999", e.get("n") or k, tuple(vivas))
+    return out
+
+
+def mensaje_lista(antes, ahora, titulo):
+    def orden(claves, d):
+        return sorted(claves, key=lambda k: (d[k][0], d[k][1]))
+
+    nuevos = [k for k in ahora if k not in antes]
+    cambiados = [k for k in ahora if k in antes and ahora[k][1:] != antes[k][1:]]
+    quitados = [k for k in antes if k not in ahora]
+    lineas = [f"🔄 <b>{titulo}: información actualizada</b>", ""]
+    for k in orden(nuevos, ahora):
+        lineas.append(f"🆕 <b>{esc(ahora[k][1])}</b>")
+        lineas += [f"   {t}" for t in ahora[k][2]]
+    for k in orden(cambiados, ahora):
+        _, n, ls = ahora[k]
+        _, n0, ls0 = antes[k]
+        lineas.append(f"✏️ <b>{esc(n)}</b>" + (f" (antes «{esc(n0)}»)" if n0 != n else ""))
+        lineas += [f"   ➖ <s>{t}</s>" for t in ls0 if t not in ls]
+        lineas += [f"   ➕ {t}" for t in ls if t not in ls0]
+    for k in orden(quitados, antes):
+        lineas.append(f"🗑️ <b>{esc(antes[k][1])}</b>: ya no aparece en la web")
+    lineas += ["", f"📋 <b>{titulo} (lista completa)</b>"]
+    for k in orden(ahora, ahora):
+        lineas.append(f"• <b>{esc(ahora[k][1])}</b>")
+        lineas += [f"   {t}" for t in ahora[k][2]]
+    return "\n".join(lineas)
+
+
+def cambios_lista(state, actual, now, titulo):
+    """Mensaje con los cambios en la lista de próximos eventos, o None si no hay (o aún no se han confirmado)."""
+    if "lista" not in state:
+        state["lista"] = actual    # primera vez: se guarda sin avisar
+        return None
+    antes, ahora = lista_viva(state["lista"], now), lista_viva(actual, now)
+    if antes == ahora:
+        state.pop("lista_pend", None)
+        return None
+    firma = hashlib.sha1(json.dumps(sorted(ahora.items()), ensure_ascii=False).encode()).hexdigest()[:12]
+    if state.get("lista_pend") != firma:
+        state["lista_pend"] = firma   # se confirma en la próxima lectura
+        return None
+    return mensaje_lista(antes, ahora, titulo)
+
+
+def guardar_lista(state, actual):
+    state["lista"] = actual
+    state.pop("lista_pend", None)
+
+
+def enviar_largo(text, dry_run=False):
+    ok = True
+    for t in trozos(text):
+        ok &= send(t, dry_run=dry_run)
+        time.sleep(0.5)
+    return ok
+
+def lista_conciertos(eventos):
+    """Foto de los próximos conciertos para el aviso «🔄 información actualizada»."""
+    out = {}
+    for e in eventos.values():
+        ini = parse_iso(e["inicio"])
+        fecha = fmt_dt(ini) if e.get("hora", True) else fmt_dia(ini)
+        lineas = [(esc(f"📅 {fecha}" + (f" · {e['sala']}" if e.get("sala") else "")), None)]
+        v = parse_iso(e.get("venta"))
+        lineas.append((esc(linea_venta(e)), v))
+        out[e["id"]] = entrada_lista(e["nombre"], ini, lineas)
+    return out
+
+
 # --------------------------------------------------------------------------- lógica principal
 
 def check(dry_run=False, now=None):
@@ -490,6 +596,14 @@ def check(dry_run=False, now=None):
     conocidos = {k: c for k, c in conocidos.items()
                  if (parse_iso(c.get("inicio")) or now) > now - timedelta(days=2)}
 
+    # 5) Cambios en la lista de próximos conciertos (solo con la agenda recién leída)
+    actual = lista_conciertos(futuros)
+    msg_lista = None
+    if first_run:
+        guardar_lista(state, actual)
+    elif fresca:
+        msg_lista = cambios_lista(state, actual, now, "Próximos conciertos en el Roig Arena")
+
     if first_run:
         messages = [build_status({k: e for k, e in futuros.items() if parse_iso(e["inicio"]) > now}, now,
                                  intro="✅ <b>Bot de entradas del Roig Arena activado</b>\n"
@@ -500,6 +614,9 @@ def check(dry_run=False, now=None):
     for msg in messages:
         sent_ok &= send(msg, dry_run=dry_run)
         time.sleep(1)
+    if msg_lista and enviar_largo(msg_lista, dry_run=dry_run):
+        guardar_lista(state, actual)
+        messages.append(msg_lista)
 
     for aviso_at, k_rem, e in sorted(pendientes, key=lambda x: x[0]):
         falta = (aviso_at - datetime.now(timezone.utc)).total_seconds()

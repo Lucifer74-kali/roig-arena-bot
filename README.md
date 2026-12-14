@@ -13,6 +13,7 @@ Roig Arena** de València (agenda de `www.roigarena.com`, categoría «Música»
 | 🟢 ¡YA A LA VENTA! (previo) | **1 hora antes de que abra la venta** de cada concierto. Si la web no da la hora, la víspera a las 23:00. Lleva el enlace **Comprar** para que la app espere y entre sola |
 | 🟢 ¡YA A LA VENTA! | En el momento en que abre la venta (o cuando aparece un concierto que ya se vende), con el enlace **Comprar** |
 | 🔴 Agotado | El concierto se agota |
+| 🔄 Información actualizada | Cuando cambia la lista de próximos conciertos (concierto nuevo o quitado, cambio de fecha/hora o de la fecha de venta): te manda lo que ha cambiado y la lista completa |
 | 🟢 ¡VUELVE A HABER ENTRADAS! | Vuelven a quedar entradas de un concierto agotado |
 
 El enlace **Comprar** es el de la taquilla del propio Roig Arena (`venta.ticketing.roigarena.com`) o, si el concierto
