@@ -600,6 +600,12 @@
    "venta": "2026-07-14T17:00:00+00:00",
    "venta_hora": true
   },
+  "fd2dedba-08fa-4bd0-b52f-24443af6fff2": {
+   "agotado": false,
+   "inicio": "2027-05-16T19:00:00+00:00",
+   "venta": "2026-12-15T11:00:00+00:00",
+   "venta_hora": false
+  },
   "fef6cc94-7cc4-4268-967e-52e040706fc2": {
    "agotado": false,
    "inicio": "2027-11-27T20:00:00+00:00",
@@ -1987,6 +1993,7 @@
  "notified": [
   "ann|0c4106e2-011c-4602-8991-daf4eabd66fd|2026-12-16T11:00:00+00:00",
   "ann|5dae00a6-7378-48b6-9415-bf66f27077e3|2026-12-17T11:00:00+00:00",
+  "ann|fd2dedba-08fa-4bd0-b52f-24443af6fff2|2026-12-15T11:00:00+00:00",
   "new|012bf2ac-6d8a-4452-ab8a-aeb4c25e2f70",
   "new|02deb927-f4e2-4832-8576-2d2f7281da34",
   "new|05a8a406-8e5c-4366-98ee-e3adc79b97cf",
@@ -2090,6 +2097,7 @@
   "new|f9c906b9-eaed-4f63-93b1-badfeb3afca0",
   "new|fb232061-1dae-4e5c-a2b5-b155e0790f7c",
   "new|fc696272-675d-4be9-8213-72bbb6a97535",
+  "new|fd2dedba-08fa-4bd0-b52f-24443af6fff2",
   "new|fef6cc94-7cc4-4268-967e-52e040706fc2",
   "open|012bf2ac-6d8a-4452-ab8a-aeb4c25e2f70|2026-09-07T14:30:00+00:00",
   "open|02deb927-f4e2-4832-8576-2d2f7281da34|2026-09-11T08:00:00+00:00",
