@@ -603,6 +603,1366 @@
  },
  "heartbeat": "2026-12-10T20:47:42.127005+00:00",
  "initialized": true,
+ "lista": {
+  "012bf2ac-6d8a-4452-ab8a-aeb4c25e2f70": {
+   "f": "2027-01-22T20:00:00+00:00",
+   "l": [
+    [
+     "📅 viernes 22 ene 2027 a las 21:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: lunes 7 sep 2026 (hora no publicada)",
+     "2026-09-07T14:30:00+00:00"
+    ]
+   ],
+   "n": "Xoel López"
+  },
+  "02deb927-f4e2-4832-8576-2d2f7281da34": {
+   "f": "2027-03-14T20:00:00+00:00",
+   "l": [
+    [
+     "📅 domingo 14 mar 2027 a las 21:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: viernes 11 sep 2026 (hora no publicada)",
+     "2026-09-11T08:00:00+00:00"
+    ]
+   ],
+   "n": "Squeeze"
+  },
+  "05a8a406-8e5c-4366-98ee-e3adc79b97cf": {
+   "f": "2027-01-23T20:00:00+00:00",
+   "l": [
+    [
+     "📅 sábado 23 ene 2027 a las 21:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: jueves 11 jun 2026 (hora no publicada)",
+     "2026-06-11T10:00:00+00:00"
+    ]
+   ],
+   "n": "Fin de gira - Carlos Ares"
+  },
+  "0a4d7e06-ddad-47ff-aa72-f4b8a2b18da1": {
+   "f": "2027-04-09T19:00:00+00:00",
+   "l": [
+    [
+     "📅 viernes 9 abr 2027 · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: lunes 16 nov 2026 (hora no publicada)",
+     "2026-11-16T11:00:00+00:00"
+    ]
+   ],
+   "n": "Funambulista"
+  },
+  "0a9ccc81-6728-4404-a47a-01216917c0ba": {
+   "f": "2027-03-23T19:30:00+00:00",
+   "l": [
+    [
+     "📅 martes 23 mar 2027 a las 20:30 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: martes 26 may 2026 (hora no publicada)",
+     "2026-05-26T08:00:00+00:00"
+    ]
+   ],
+   "n": "Kings of Metal Fighting The World Tour 2027 - Manowar"
+  },
+  "0ab78ede-b6a3-4604-bf4c-ad2ede98a1aa": {
+   "f": "2027-05-07T19:00:00+00:00",
+   "l": [
+    [
+     "📅 viernes 7 may 2027 a las 21:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: miércoles 25 nov 2026 (hora no publicada)",
+     "2026-11-25T19:00:00+00:00"
+    ]
+   ],
+   "n": "Zona Cero Tour - Rulo y la Contrabanda"
+  },
+  "0c4106e2-011c-4602-8991-daf4eabd66fd": {
+   "f": "2027-10-29T19:00:00+00:00",
+   "l": [
+    [
+     "📅 viernes 29 oct 2027 a las 21:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: miércoles 16 dic 2026 (hora no publicada)",
+     "2026-12-16T11:00:00+00:00"
+    ]
+   ],
+   "n": "La Fuga"
+  },
+  "0ca60a8f-a25c-45c8-b115-6fbfe7ba4860": {
+   "f": "2027-01-09T20:00:00+00:00",
+   "l": [
+    [
+     "📅 sábado 9 ene 2027 a las 21:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: jueves 29 ene 2026 (hora no publicada)",
+     "2026-01-29T11:00:00+00:00"
+    ]
+   ],
+   "n": "VÉRTIGO TOUR - OBK"
+  },
+  "0dc3f2ae-77fe-42a2-ba0c-afdf74864d09": {
+   "f": "2027-05-14T19:00:00+00:00",
+   "l": [
+    [
+     "📅 viernes 14 may 2027 a las 21:00 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: viernes 27 nov 2026 (hora no publicada)",
+     "2026-11-27T11:00:00+00:00"
+    ]
+   ],
+   "n": "Nil Moliner"
+  },
+  "174deb4d-d27d-46b1-8553-b51428503b1a": {
+   "f": "2027-04-24T19:00:00+00:00",
+   "l": [
+    [
+     "📅 sábado 24 abr 2027 a las 21:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: viernes 29 may 2026 (hora no publicada)",
+     "2026-05-29T13:00:00+00:00"
+    ]
+   ],
+   "n": "Pasado, presente y futuro - Bombai"
+  },
+  "17d101c0-b0ec-4fd2-ae1d-3864e417549e": {
+   "f": "2027-04-03T18:30:00+00:00",
+   "l": [
+    [
+     "📅 sábado 3 abr 2027 a las 20:30 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: viernes 5 jun 2026 a las 12:00 h",
+     "2026-06-05T10:00:00+00:00"
+    ]
+   ],
+   "n": "Lo que guardas te hace volver Tour - El Barrio"
+  },
+  "17fa2ad6-83ee-4880-8ec6-7eed8c2494fe": {
+   "f": "2027-02-12T20:00:00+00:00",
+   "l": [
+    [
+     "📅 viernes 12 feb 2027 a las 21:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: martes 27 oct 2026 (hora no publicada)",
+     "2026-10-27T18:00:00+00:00"
+    ]
+   ],
+   "n": "Barry B"
+  },
+  "196b3dc9-7be6-4e03-b435-5e7d08576e70": {
+   "f": "2026-12-16T19:30:00+00:00",
+   "l": [
+    [
+     "📅 miércoles 16 dic 2026 a las 20:30 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: miércoles 7 oct 2026 (hora no publicada)",
+     "2026-10-07T19:30:00+00:00"
+    ]
+   ],
+   "n": "Raya Real - Con Alegría"
+  },
+  "19991eed-ab36-4705-84e9-fbff24385510": {
+   "f": "2027-01-02T19:00:00+00:00",
+   "l": [
+    [
+     "📅 sábado 2 ene 2027 a las 20:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: sábado 17 oct 2026 (hora no publicada)",
+     "2026-10-17T10:00:00+00:00"
+    ]
+   ],
+   "n": "Harry Sinfónico | 20:00h"
+  },
+  "1ac69970-f7ab-4172-9435-3f1d78c1b961": {
+   "f": "2026-12-18T17:00:00+00:00",
+   "l": [
+    [
+     "📅 viernes 18 dic 2026 a las 18:00 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: martes 30 jun 2026 (hora no publicada)",
+     "2026-06-30T15:00:00+00:00"
+    ]
+   ],
+   "n": "Japan Sound Quest"
+  },
+  "1af75505-953c-489b-8c97-d353e91b3757": {
+   "f": "2027-06-05T18:00:00+00:00",
+   "l": [
+    [
+     "📅 sábado 5 jun 2027 a las 20:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: jueves 30 jul 2026 (hora no publicada)",
+     "2026-07-30T09:00:00+00:00"
+    ]
+   ],
+   "n": "80sEnEspañol - MESCALINA"
+  },
+  "26d59a19-a202-498c-80c4-8b49764fbc13": {
+   "f": "2027-05-19T19:00:00+00:00",
+   "l": [
+    [
+     "📅 miércoles 19 may 2027 a las 21:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: viernes 27 nov 2026 (hora no publicada)",
+     "2026-11-27T09:00:00+00:00"
+    ]
+   ],
+   "n": "The Cat Empire"
+  },
+  "27642591-5b88-4893-9f16-d44c5e071f85": {
+   "f": "2027-01-09T15:00:00+00:00",
+   "l": [
+    [
+     "📅 sábado 9 ene 2027 a las 16:00 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: jueves 10 sep 2026 (hora no publicada)",
+     "2026-09-10T16:00:00+00:00"
+    ]
+   ],
+   "n": "Universo Makina Valencia"
+  },
+  "2d7c30af-c9f3-4407-b7dd-038f110ea23c": {
+   "f": "2027-01-28T20:00:00+00:00",
+   "l": [
+    [
+     "📅 jueves 28 ene 2027 a las 21:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: jueves 10 dic 2026 (hora no publicada)",
+     "2026-12-10T14:00:00+00:00"
+    ]
+   ],
+   "n": "C Marí"
+  },
+  "2daf16a5-e0a2-42d6-97bc-6b1a9a556ffc": {
+   "f": "2027-05-08T19:30:00+00:00",
+   "l": [
+    [
+     "📅 sábado 8 may 2027 a las 21:30 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: martes 1 sep 2026 (hora no publicada)",
+     "2026-09-01T10:00:00+00:00"
+    ]
+   ],
+   "n": "Los Invaders"
+  },
+  "2f2ad30e-a1e4-4eb7-b454-7af824e855f9": {
+   "f": "2027-11-27T19:30:00+00:00",
+   "l": [
+    [
+     "📅 sábado 27 nov 2027 a las 20:30 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: miércoles 25 nov 2026 (hora no publicada)",
+     "2026-11-25T11:00:00+00:00"
+    ]
+   ],
+   "n": "\"Legacy\", a Pink Floyd Tribute Show"
+  },
+  "317605f7-9f79-489a-9880-63d6f1b4dc2d": {
+   "f": "2027-04-17T19:00:00+00:00",
+   "l": [
+    [
+     "📅 sábado 17 abr 2027 a las 21:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: jueves 8 oct 2026 (hora no publicada)",
+     "2026-10-08T10:00:00+00:00"
+    ]
+   ],
+   "n": "Anunciado en Televisión - Pignoise"
+  },
+  "357daf2d-4a89-4e0b-a1c5-d949022cb2ff": {
+   "f": "2027-01-24T19:30:00+00:00",
+   "l": [
+    [
+     "📅 domingo 24 ene 2027 a las 20:30 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: jueves 8 oct 2026 (hora no publicada)",
+     "2026-10-08T07:00:00+00:00"
+    ]
+   ],
+   "n": "Muse 2027"
+  },
+  "37360882-53ad-4d20-b955-fc0c8106f924": {
+   "f": "2027-01-29T20:00:00+00:00",
+   "l": [
+    [
+     "📅 viernes 29 ene 2027 a las 21:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: jueves 25 jun 2026 (hora no publicada)",
+     "2026-06-25T08:00:00+00:00"
+    ]
+   ],
+   "n": "No quiero hablar de mí, pero yo - Albert Pla"
+  },
+  "3913c37d-2c20-41f4-b3f6-57ad759a604f": {
+   "f": "2027-04-18T19:00:00+00:00",
+   "l": [
+    [
+     "📅 domingo 18 abr 2027 a las 21:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: martes 27 oct 2026 (hora no publicada)",
+     "2026-10-27T18:00:00+00:00"
+    ]
+   ],
+   "n": "SanLuis - Aunque Sea Todo World Tour 2027"
+  },
+  "3be31436-87b4-4c33-bc48-5c3841ac2360": {
+   "f": "2027-01-02T16:00:00+00:00",
+   "l": [
+    [
+     "📅 sábado 2 ene 2027 a las 17:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: sábado 17 oct 2026 (hora no publicada)",
+     "2026-10-17T10:00:00+00:00"
+    ]
+   ],
+   "n": "Harry Sinfónico | 17:00h"
+  },
+  "3c52facd-434c-4445-8775-92291beb837e": {
+   "f": "2027-10-09T19:00:00+00:00",
+   "l": [
+    [
+     "📅 sábado 9 oct 2027 a las 21:00 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: miércoles 7 oct 2026 (hora no publicada)",
+     "2026-10-07T10:00:00+00:00"
+    ]
+   ],
+   "n": "Siloé"
+  },
+  "3f1509ee-bba7-4a91-a9b7-17d81466bb13": {
+   "f": "2027-03-12T20:00:00+00:00",
+   "l": [
+    [
+     "📅 viernes 12 mar 2027 a las 21:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: jueves 3 dic 2026 (hora no publicada)",
+     "2026-12-03T09:00:00+00:00"
+    ]
+   ],
+   "n": "Benito Kamelas"
+  },
+  "3fb54611-6cae-4d81-8234-a32d477fe1e5": {
+   "f": "2027-04-24T19:00:00+00:00",
+   "l": [
+    [
+     "📅 sábado 24 abr 2027",
+     ""
+    ],
+    [
+     "🗓️ Venta: viernes 20 nov 2026 (hora no publicada)",
+     "2026-11-20T14:00:00+00:00"
+    ]
+   ],
+   "n": "Pablo Alborán"
+  },
+  "47907f2b-ab8d-4064-bf73-81574fadf814": {
+   "f": "2027-10-31T19:00:00+00:00",
+   "l": [
+    [
+     "📅 domingo 31 oct 2027 a las 20:00 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: lunes 9 mar 2026 a las 21:30 h",
+     "2026-03-09T20:30:00+00:00"
+    ]
+   ],
+   "n": "World Tour 2026/27 - Il Volo"
+  },
+  "4c6675a1-01d0-4517-b76e-1baa4680b962": {
+   "f": "2027-04-29T18:30:00+00:00",
+   "l": [
+    [
+     "📅 jueves 29 abr 2027 a las 20:30 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: jueves 15 oct 2026 a las 12:00 h",
+     "2026-10-15T10:00:00+00:00"
+    ]
+   ],
+   "n": "Lucho RK"
+  },
+  "53b854a3-3cc7-4a6e-bac9-607eb526bcf5": {
+   "f": "2027-01-02T11:00:00+00:00",
+   "l": [
+    [
+     "📅 sábado 2 ene 2027 a las 12:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: jueves 22 oct 2026 (hora no publicada)",
+     "2026-10-22T13:00:00+00:00"
+    ]
+   ],
+   "n": "Harry Sinfónico | 12:00h"
+  },
+  "554a416b-afcb-49bb-9eb8-4eef1a901e96": {
+   "f": "2027-01-19T19:00:00+00:00",
+   "l": [
+    [
+     "📅 martes 19 ene 2027 a las 20:00 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: miércoles 4 mar 2026 a las 17:00 h",
+     "2026-03-04T16:00:00+00:00"
+    ]
+   ],
+   "n": "Futttura Tour - TINI"
+  },
+  "575004fb-2ff9-402a-ac33-a151d239d5d0": {
+   "f": "2027-04-16T19:00:00+00:00",
+   "l": [
+    [
+     "📅 viernes 16 abr 2027 a las 21:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: jueves 8 oct 2026 (hora no publicada)",
+     "2026-10-08T08:30:00+00:00"
+    ]
+   ],
+   "n": "Anunciado en Televisión - Pignoise"
+  },
+  "5b1325a2-76fc-499d-8f18-57c2230ef6d8": {
+   "f": "2027-03-20T20:00:00+00:00",
+   "l": [
+    [
+     "📅 sábado 20 mar 2027 a las 21:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: viernes 27 nov 2026 (hora no publicada)",
+     "2026-11-27T11:00:00+00:00"
+    ]
+   ],
+   "n": "Rubén Simeó - Partita Zero"
+  },
+  "5ee96a3d-6ec7-41d9-88cc-8af01aa112a9": {
+   "f": "2027-02-04T23:00:00+00:00",
+   "l": [
+    [
+     "📅 viernes 5 feb 2027 · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: jueves 4 jun 2026 (hora no publicada)",
+     "2026-06-04T10:00:00+00:00"
+    ]
+   ],
+   "n": "Niña Polaca"
+  },
+  "5f3fcd2a-3285-4b53-9b2f-3345836bb164": {
+   "f": "2027-04-23T19:00:00+00:00",
+   "l": [
+    [
+     "📅 viernes 23 abr 2027 a las 21:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: viernes 16 oct 2026 (hora no publicada)",
+     "2026-10-16T10:00:00+00:00"
+    ]
+   ],
+   "n": "LOGICALTRAMP – THE SPIRIT OF SUPERTRAMP"
+  },
+  "5fff2a90-2b6c-4ab7-98ce-b91334c67b2c": {
+   "f": "2027-01-16T20:00:00+00:00",
+   "l": [
+    [
+     "📅 sábado 16 ene 2027 a las 21:00 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: miércoles 5 nov 2025 a las 12:00 h",
+     "2025-11-05T11:00:00+00:00"
+    ]
+   ],
+   "n": "Ritorno a la via dalma Tour - Sergio Dalma"
+  },
+  "60102c95-8a89-4b39-a999-1d9b59f0154e": {
+   "f": "2026-12-15T20:00:00+00:00",
+   "l": [
+    [
+     "📅 martes 15 dic 2026 a las 21:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: viernes 24 jul 2026 a las 10:00 h",
+     "2026-07-24T08:00:00+00:00"
+    ]
+   ],
+   "n": "The Trouble With The Truth Tour - Macy Gray"
+  },
+  "693c22e9-8a22-4e83-8530-4df8fc308def": {
+   "f": "2027-02-04T19:30:00+00:00",
+   "l": [
+    [
+     "📅 jueves 4 feb 2027 a las 20:30 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: domingo 31 may 2026 a las 20:00 h",
+     "2026-05-31T18:00:00+00:00"
+    ]
+   ],
+   "n": "SB2 Tour Deluxe - Hecky"
+  },
+  "6ae6727f-4233-40c3-8df7-5652257f696c": {
+   "f": "2027-11-19T19:00:00+00:00",
+   "l": [
+    [
+     "📅 viernes 19 nov 2027 a las 20:00 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: viernes 4 dic 2026 a las 10:00 h",
+     "2026-12-04T09:00:00+00:00"
+    ]
+   ],
+   "n": "Rels B - FLAKK TOUR"
+  },
+  "6e130be9-5876-4cd9-ac4d-29ffee43e0f6": {
+   "f": "2027-04-10T15:00:00+00:00",
+   "l": [
+    [
+     "📅 sábado 10 abr 2027 a las 17:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: miércoles 21 oct 2026 (hora no publicada)",
+     "2026-10-21T09:00:00+00:00"
+    ]
+   ],
+   "n": "Emotional by Miguel Serna"
+  },
+  "777d644a-7d55-4294-bdac-b6d657dd0b58": {
+   "f": "2027-04-02T19:00:00+00:00",
+   "l": [
+    [
+     "📅 viernes 2 abr 2027 a las 21:00 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: miércoles 20 may 2026 a las 20:00 h",
+     "2026-05-20T18:00:00+00:00"
+    ]
+   ],
+   "n": "Anais 2027 Tour - Cano"
+  },
+  "7860f463-3988-46c0-908a-4ccfbd509828": {
+   "f": "2027-05-22T19:00:00+00:00",
+   "l": [
+    [
+     "📅 sábado 22 may 2027 a las 21:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: jueves 8 oct 2026 (hora no publicada)",
+     "2026-10-08T11:00:00+00:00"
+    ]
+   ],
+   "n": "Burning"
+  },
+  "7876ea79-81e4-412f-a3ce-4c6df88808fb": {
+   "f": "2027-03-06T16:00:00+00:00",
+   "l": [
+    [
+     "📅 sábado 6 mar 2027 a las 17:00 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: miércoles 4 nov 2026 (hora no publicada)",
+     "2026-11-04T11:00:00+00:00"
+    ]
+   ],
+   "n": "Remember del Arena: Especial Fallas"
+  },
+  "78d2fc7a-1c09-4b92-852c-ce1d02d6dfce": {
+   "f": "2027-03-04T18:00:00+00:00",
+   "l": [
+    [
+     "📅 jueves 4 mar 2027 a las 19:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: martes 3 nov 2026 (hora no publicada)",
+     "2026-11-03T18:00:00+00:00"
+    ]
+   ],
+   "n": "Mala Conducta 007: John Põ + Vreno Yg + Uru"
+  },
+  "7a790bb4-3bff-4ca5-b716-000d32a2f958": {
+   "f": "2027-02-13T19:30:00+00:00",
+   "l": [
+    [
+     "📅 sábado 13 feb 2027 a las 20:30 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: miércoles 8 jul 2026 (hora no publicada)",
+     "2026-07-08T11:00:00+00:00"
+    ]
+   ],
+   "n": "La Gira - Hakuna"
+  },
+  "7f24b031-53da-47f0-b2df-ce6c03f2690f": {
+   "f": "2027-05-10T18:00:00+00:00",
+   "l": [
+    [
+     "📅 lunes 10 may 2027 a las 20:00 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: martes 24 mar 2026 a las 11:00 h",
+     "2026-03-24T10:00:00+00:00"
+    ]
+   ],
+   "n": "The World of Hans Zimmer A New Dimension"
+  },
+  "7ff8fae5-d805-4402-a8db-fb207db7fa23": {
+   "f": "2027-03-06T21:00:00+00:00",
+   "l": [
+    [
+     "📅 sábado 6 mar 2027 a las 22:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: jueves 5 nov 2026 (hora no publicada)",
+     "2026-11-05T16:00:00+00:00"
+    ]
+   ],
+   "n": "Homenaje a Nino Bravo Rock y Corazón"
+  },
+  "802a9fee-cd5c-4db8-9f28-d802efa4ab7a": {
+   "f": "2027-05-01T19:00:00+00:00",
+   "l": [
+    [
+     "📅 sábado 1 may 2027 a las 21:00 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: martes 5 may 2026 a las 10:00 h",
+     "2026-05-05T08:00:00+00:00"
+    ]
+   ],
+   "n": "Seguridad Social y Amigos"
+  },
+  "80593c9b-629c-49be-a91c-f2cf1747a2f5": {
+   "f": "2027-05-22T19:00:00+00:00",
+   "l": [
+    [
+     "📅 sábado 22 may 2027 a las 21:00 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: viernes 2 oct 2026 (hora no publicada)",
+     "2026-10-02T12:00:00+00:00"
+    ]
+   ],
+   "n": "Tour Eternos - David Bisbal"
+  },
+  "855f117a-7fc1-41a2-9855-9cb1f3491e67": {
+   "f": "2027-01-30T19:00:00+00:00",
+   "l": [
+    [
+     "📅 sábado 30 ene 2027 a las 20:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: jueves 30 abr 2026 a las 11:00 h",
+     "2026-04-30T09:00:00+00:00"
+    ]
+   ],
+   "n": "EDITORS"
+  },
+  "891b3136-faf7-4269-ac31-6c543a379079": {
+   "f": "2027-05-23T19:00:00+00:00",
+   "l": [
+    [
+     "📅 domingo 23 may 2027 a las 21:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: martes 15 sep 2026 (hora no publicada)",
+     "2026-09-15T10:00:00+00:00"
+    ]
+   ],
+   "n": "Tour “A Flor do Recomeço” - Salvador Sobral"
+  },
+  "8c357f0e-4507-4f40-9ea3-918b904e130a": {
+   "f": "2027-11-13T20:00:00+00:00",
+   "l": [
+    [
+     "📅 sábado 13 nov 2027 a las 21:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: viernes 13 nov 2026 (hora no publicada)",
+     "2026-11-13T11:00:00+00:00"
+    ]
+   ],
+   "n": "Daft Funk Live – A Retrospective Celebration of Daft Punk"
+  },
+  "905c24eb-3166-4829-9b05-8492b2385e3a": {
+   "f": "2027-02-13T20:00:00+00:00",
+   "l": [
+    [
+     "📅 sábado 13 feb 2027 a las 21:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: martes 6 oct 2026 (hora no publicada)",
+     "2026-10-06T10:00:00+00:00"
+    ]
+   ],
+   "n": "Barry B"
+  },
+  "9486a487-43ab-4963-9fe4-6dd16a91ba05": {
+   "f": "2027-05-27T19:00:00+00:00",
+   "l": [
+    [
+     "📅 jueves 27 may 2027 a las 21:00 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: miércoles 30 sep 2026 a las 16:00 h",
+     "2026-09-30T14:00:00+00:00"
+    ]
+   ],
+   "n": "Pablo López"
+  },
+  "9862c58c-496b-4cb9-9653-632dc9a5989d": {
+   "f": "2027-04-30T08:00:00+00:00",
+   "l": [
+    [
+     "📅 viernes 30 abr 2027 · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: jueves 15 oct 2026 a las 12:00 h",
+     "2026-10-15T10:00:00+00:00"
+    ]
+   ],
+   "n": "Lucho RK"
+  },
+  "9c8e1e6a-69e5-4870-bdbc-19ef5d74fb7f": {
+   "f": "2027-02-06T19:30:00+00:00",
+   "l": [
+    [
+     "📅 sábado 6 feb 2027 a las 20:30 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: viernes 12 jun 2026 (hora no publicada)",
+     "2026-06-12T10:00:00+00:00"
+    ]
+   ],
+   "n": "Camisa de fuerza Tour - Kase.O"
+  },
+  "a075f57c-9d9e-4d01-af97-4ee9ed5ac25b": {
+   "f": "2027-05-23T18:30:00+00:00",
+   "l": [
+    [
+     "📅 domingo 23 may 2027 a las 20:30 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: martes 19 may 2026 a las 12:00 h",
+     "2026-05-19T10:00:00+00:00"
+    ]
+   ],
+   "n": "D. Valentino"
+  },
+  "a2652544-76ca-46e6-a1fe-35c717417b41": {
+   "f": "2027-04-09T18:30:00+00:00",
+   "l": [
+    [
+     "📅 viernes 9 abr 2027 a las 20:30 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: viernes 17 abr 2026 a las 10:00 h",
+     "2026-04-17T08:00:00+00:00"
+    ]
+   ],
+   "n": "A Beautiful Lie vs This Is War - Thirty Seconds to Mars"
+  },
+  "a3f4fb56-cbbd-4d53-aa0c-6041e2c58df6": {
+   "f": "2027-01-14T19:30:00+00:00",
+   "l": [
+    [
+     "📅 jueves 14 ene 2027 a las 20:30 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: jueves 10 sep 2026 (hora no publicada)",
+     "2026-09-10T10:00:00+00:00"
+    ]
+   ],
+   "n": "El Día Que Me Olvides Tour - Segunda Fecha - Walls"
+  },
+  "a48fe225-fee8-44d9-8921-c0deaf9e742c": {
+   "f": "2027-10-15T19:00:00+00:00",
+   "l": [
+    [
+     "📅 viernes 15 oct 2027 a las 21:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: jueves 22 oct 2026 (hora no publicada)",
+     "2026-10-22T08:00:00+00:00"
+    ]
+   ],
+   "n": "Rodrigo Cuevas - La Belleza"
+  },
+  "a81049c5-0a07-463b-b6b8-5ea88b2af5d4": {
+   "f": "2027-11-26T21:00:00+00:00",
+   "l": [
+    [
+     "📅 viernes 26 nov 2027 a las 22:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: lunes 30 nov 2026 (hora no publicada)",
+     "2026-11-30T11:00:00+00:00"
+    ]
+   ],
+   "n": "Depedro"
+  },
+  "af7d8981-3eff-4b39-b368-9f9520795b8c": {
+   "f": "2027-04-25T17:00:00+00:00",
+   "l": [
+    [
+     "📅 domingo 25 abr 2027 a las 19:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: jueves 8 oct 2026 (hora no publicada)",
+     "2026-10-08T08:00:00+00:00"
+    ]
+   ],
+   "n": "Pasión Vega - 'Pasión Almodóvar'"
+  },
+  "af9a6daa-7600-4ccd-83a5-9d9ffca793a8": {
+   "f": "2027-07-03T19:00:00+00:00",
+   "l": [
+    [
+     "📅 sábado 3 jul 2027 a las 21:00 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: miércoles 28 oct 2026 (hora no publicada)",
+     "2026-10-28T11:00:00+00:00"
+    ]
+   ],
+   "n": "Camilo"
+  },
+  "b3db264e-0dbd-4ab7-91eb-cba0a9068543": {
+   "f": "2027-01-16T20:00:00+00:00",
+   "l": [
+    [
+     "📅 sábado 16 ene 2027 a las 21:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: martes 2 jun 2026 (hora no publicada)",
+     "2026-06-02T10:00:00+00:00"
+    ]
+   ],
+   "n": "El Tour Intergaláctico - La La Love You"
+  },
+  "b69799a9-e117-4bf1-a5dd-69526763f37c": {
+   "f": "2027-09-24T18:00:00+00:00",
+   "l": [
+    [
+     "📅 viernes 24 sep 2027 a las 20:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: viernes 25 sep 2026 a las 10:00 h",
+     "2026-09-25T08:00:00+00:00"
+    ]
+   ],
+   "n": "Deacon Blue"
+  },
+  "bcfe24a8-b0bc-4c5b-8c58-3ab9e4a6e2c5": {
+   "f": "2027-02-06T20:00:00+00:00",
+   "l": [
+    [
+     "📅 sábado 6 feb 2027 a las 21:00 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: martes 1 sep 2026 (hora no publicada)",
+     "2026-09-01T18:00:00+00:00"
+    ]
+   ],
+   "n": "Raule"
+  },
+  "be259b4c-c5b7-4453-8e63-4a81f991eae8": {
+   "f": "2027-02-07T15:00:00+00:00",
+   "l": [
+    [
+     "📅 domingo 7 feb 2027 · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: viernes 4 dic 2026 (hora no publicada)",
+     "2026-12-04T13:00:00+00:00"
+    ]
+   ],
+   "n": "In The Hood - Wade"
+  },
+  "be39b221-90a6-405c-845b-7f81acd70e78": {
+   "f": "2027-01-22T23:00:00+00:00",
+   "l": [
+    [
+     "📅 sábado 23 ene 2027",
+     ""
+    ],
+    [
+     "🗓️ Venta: jueves 8 oct 2026 (hora no publicada)",
+     "2026-10-08T07:00:00+00:00"
+    ]
+   ],
+   "n": "Muse 2027"
+  },
+  "bfbc2cce-3e2e-4838-be80-92acee722d26": {
+   "f": "2027-01-10T19:00:00+00:00",
+   "l": [
+    [
+     "📅 domingo 10 ene 2027 a las 20:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: viernes 7 ago 2026 (hora no publicada)",
+     "2026-08-07T10:00:00+00:00"
+    ]
+   ],
+   "n": "Simply The Best - Tina Turner Tribute"
+  },
+  "c07cfa44-2c18-44c0-a6b7-bae2393652f3": {
+   "f": "2026-12-19T16:00:00+00:00",
+   "l": [
+    [
+     "📅 sábado 19 dic 2026 a las 17:00 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: jueves 27 ago 2026 (hora no publicada)",
+     "2026-08-27T19:30:00+00:00"
+    ]
+   ],
+   "n": "Festival Locos por la Música Valencia 2026"
+  },
+  "c671512f-64ce-4d46-8c2d-b48529114ab1": {
+   "f": "2027-01-01T18:30:00+00:00",
+   "l": [
+    [
+     "📅 viernes 1 ene 2027 a las 19:30 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: miércoles 7 oct 2026 (hora no publicada)",
+     "2026-10-07T08:00:00+00:00"
+    ]
+   ],
+   "n": "Concierto Año Nuevo"
+  },
+  "ce08a772-d916-4015-98df-ca58bfe8418c": {
+   "f": "2027-06-21T18:30:00+00:00",
+   "l": [
+    [
+     "📅 lunes 21 jun 2027 a las 20:30 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: viernes 6 nov 2026 a las 10:00 h",
+     "2026-11-06T09:00:00+00:00"
+    ]
+   ],
+   "n": "Queens of the Stone Age"
+  },
+  "d458a1f8-ab87-4ed5-8b5b-d64e27dbdd63": {
+   "f": "2027-05-21T19:00:00+00:00",
+   "l": [
+    [
+     "📅 viernes 21 may 2027 a las 21:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: viernes 20 nov 2026 (hora no publicada)",
+     "2026-11-20T10:00:00+00:00"
+    ]
+   ],
+   "n": "La Cabra Mecánica"
+  },
+  "d5b3340f-1736-4a35-b60c-0f0a0fbd03fa": {
+   "f": "2027-03-19T20:00:00+00:00",
+   "l": [
+    [
+     "📅 viernes 19 mar 2027 a las 21:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: viernes 30 oct 2026 (hora no publicada)",
+     "2026-10-30T09:00:00+00:00"
+    ]
+   ],
+   "n": "Saint Etienne"
+  },
+  "d7daf74b-6a11-4c6e-9891-a40b5c4706b9": {
+   "f": "2027-04-03T19:00:00+00:00",
+   "l": [
+    [
+     "📅 sábado 3 abr 2027 a las 21:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: martes 17 nov 2026 (hora no publicada)",
+     "2026-11-17T16:00:00+00:00"
+    ]
+   ],
+   "n": "L'Entourloop"
+  },
+  "d85a4923-0dc5-4d37-8d38-31cd4e49186c": {
+   "f": "2027-03-13T20:00:00+00:00",
+   "l": [
+    [
+     "📅 sábado 13 mar 2027 a las 21:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: viernes 29 may 2026 (hora no publicada)",
+     "2026-05-29T10:00:00+00:00"
+    ]
+   ],
+   "n": "Benito Kamelas"
+  },
+  "d9513b50-6974-4cfc-a10c-72b3a424233d": {
+   "f": "2027-02-11T20:00:00+00:00",
+   "l": [
+    [
+     "📅 jueves 11 feb 2027 a las 21:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: martes 20 oct 2026 (hora no publicada)",
+     "2026-10-20T10:00:00+00:00"
+    ]
+   ],
+   "n": "Siempre Héroes"
+  },
+  "d9af6778-0e17-47e8-bbec-6bcf00fb61d6": {
+   "f": "2028-01-21T19:00:00+00:00",
+   "l": [
+    [
+     "📅 viernes 21 ene 2028 a las 20:00 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: martes 10 nov 2026 (hora no publicada)",
+     "2026-11-10T09:00:00+00:00"
+    ]
+   ],
+   "n": "André Rieu"
+  },
+  "dae164d1-1655-4e97-b314-6a329144e86a": {
+   "f": "2027-05-08T16:00:00+00:00",
+   "l": [
+    [
+     "📅 sábado 8 may 2027 a las 18:00 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: viernes 9 oct 2026 (hora no publicada)",
+     "2026-10-09T11:00:00+00:00"
+    ]
+   ],
+   "n": "FMS Internacional 2027"
+  },
+  "dea56a67-84e8-4068-be57-1a61e7faf996": {
+   "f": "2027-04-14T19:00:00+00:00",
+   "l": [
+    [
+     "📅 miércoles 14 abr 2027 a las 21:00 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: martes 17 nov 2026 (hora no publicada)",
+     "2026-11-17T14:00:00+00:00"
+    ]
+   ],
+   "n": "La Pantera"
+  },
+  "e0457808-6018-4313-a91e-b0fe84dc4a5a": {
+   "f": "2027-12-19T20:00:00+00:00",
+   "l": [
+    [
+     "📅 domingo 19 dic 2027 a las 21:00 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: viernes 27 nov 2026 (hora no publicada)",
+     "2026-11-27T11:00:00+00:00"
+    ]
+   ],
+   "n": "Pecos"
+  },
+  "e2175373-ec9e-4648-b6ed-0f336319dcaf": {
+   "f": "2028-04-26T18:30:00+00:00",
+   "l": [
+    [
+     "📅 miércoles 26 abr 2028 a las 20:30 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: viernes 18 sep 2026 (hora no publicada)",
+     "2026-09-18T15:00:00+00:00"
+    ]
+   ],
+   "n": "Una Historia Importante Tour - Eros Ramazzotti"
+  },
+  "e301bfdf-6e42-4588-9c48-040b2b61cce2": {
+   "f": "2027-02-26T20:00:00+00:00",
+   "l": [
+    [
+     "📅 viernes 26 feb 2027 a las 21:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: miércoles 21 oct 2026 (hora no publicada)",
+     "2026-10-21T09:00:00+00:00"
+    ]
+   ],
+   "n": "Alcalá Norte"
+  },
+  "e8f7dd92-d82f-4234-af99-7024fcd0a6a0": {
+   "f": "2027-12-10T20:30:00+00:00",
+   "l": [
+    [
+     "📅 viernes 10 dic 2027 a las 21:30 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: jueves 3 dic 2026 (hora no publicada)",
+     "2026-12-03T11:00:00+00:00"
+    ]
+   ],
+   "n": "La Pegatina - Gira Salas del Barrio"
+  },
+  "e92901af-e85e-4e91-9675-bd8f03e1b120": {
+   "f": "2027-02-27T20:00:00+00:00",
+   "l": [
+    [
+     "📅 sábado 27 feb 2027 a las 21:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: jueves 9 jul 2026 (hora no publicada)",
+     "2026-07-09T10:00:00+00:00"
+    ]
+   ],
+   "n": "Gira 2027 Carne con Patatas - Los Zigarros"
+  },
+  "ebe365f2-04b1-43e9-b18b-5ad036cdda90": {
+   "f": "2027-04-28T18:30:00+00:00",
+   "l": [
+    [
+     "📅 miércoles 28 abr 2027 a las 20:30 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: jueves 15 oct 2026 a las 09:30 h",
+     "2026-10-15T07:30:00+00:00"
+    ]
+   ],
+   "n": "Lucho RK"
+  },
+  "ec3bb972-8545-4358-9031-a25f4317ca18": {
+   "f": "2027-05-15T19:00:00+00:00",
+   "l": [
+    [
+     "📅 sábado 15 may 2027 a las 21:00 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: martes 10 nov 2026 (hora no publicada)",
+     "2026-11-10T11:00:00.200000+00:00"
+    ]
+   ],
+   "n": "Dani Martín"
+  },
+  "ef701dfd-0d12-470a-80b8-46ad0a84d6ff": {
+   "f": "2027-01-31T19:00:00+00:00",
+   "l": [
+    [
+     "📅 domingo 31 ene 2027 a las 20:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: lunes 13 jul 2026 a las 21:30 h",
+     "2026-07-13T19:30:00+00:00"
+    ]
+   ],
+   "n": "Kabrönes"
+  },
+  "f0a8d2d8-8a91-47ab-990c-a5ae19b1aa0a": {
+   "f": "2027-01-31T19:30:00+00:00",
+   "l": [
+    [
+     "📅 domingo 31 ene 2027 a las 20:30 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: martes 16 jun 2026 a las 11:30 h",
+     "2026-06-16T09:30:00.900000+00:00"
+    ]
+   ],
+   "n": "Gira La Calma - El Kanka"
+  },
+  "f4e9008c-60bc-4e4d-a806-87cd35f98201": {
+   "f": "2027-01-15T19:30:00+00:00",
+   "l": [
+    [
+     "📅 viernes 15 ene 2027 a las 20:30 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: miércoles 11 mar 2026 a las 12:00 h",
+     "2026-03-11T11:00:00+00:00"
+    ]
+   ],
+   "n": "El Día que me olvides Tour - Walls"
+  },
+  "f5916097-ffe0-41de-bcda-be3b4c146289": {
+   "f": "2027-03-05T18:00:00+00:00",
+   "l": [
+    [
+     "📅 viernes 5 mar 2027 a las 19:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: viernes 23 oct 2026 (hora no publicada)",
+     "2026-10-23T17:00:00+00:00"
+    ]
+   ],
+   "n": "Mala Conducta 007: L0rna + TK MAMI + AmoryOdio"
+  },
+  "f9c906b9-eaed-4f63-93b1-badfeb3afca0": {
+   "f": "2027-03-25T20:00:00+00:00",
+   "l": [
+    [
+     "📅 jueves 25 mar 2027 a las 21:00 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: jueves 19 nov 2026 (hora no publicada)",
+     "2026-11-19T15:00:00+00:00"
+    ]
+   ],
+   "n": "Paulo Londra 2027 Tour"
+  },
+  "fb232061-1dae-4e5c-a2b5-b155e0790f7c": {
+   "f": "2027-01-20T19:00:00+00:00",
+   "l": [
+    [
+     "📅 miércoles 20 ene 2027 a las 20:00 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: miércoles 4 mar 2026 a las 17:00 h",
+     "2026-03-04T16:00:00+00:00"
+    ]
+   ],
+   "n": "Futttura Tour - TINI"
+  },
+  "fc696272-675d-4be9-8213-72bbb6a97535": {
+   "f": "2027-01-08T20:00:00+00:00",
+   "l": [
+    [
+     "📅 viernes 8 ene 2027 a las 21:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: martes 14 jul 2026 a las 19:00 h",
+     "2026-07-14T17:00:00+00:00"
+    ]
+   ],
+   "n": "Cupido"
+  },
+  "fef6cc94-7cc4-4268-967e-52e040706fc2": {
+   "f": "2027-11-27T20:00:00+00:00",
+   "l": [
+    [
+     "📅 sábado 27 nov 2027 a las 21:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: lunes 30 nov 2026 (hora no publicada)",
+     "2026-11-30T12:30:00+00:00"
+    ]
+   ],
+   "n": "Mil y Una Noches, 20 Conmigo Gira Despedida 2027 - Maki & María Artés"
+  }
+ },
  "notified": [
   "ann|0c4106e2-011c-4602-8991-daf4eabd66fd|2026-12-16T11:00:00+00:00",
   "new|012bf2ac-6d8a-4452-ab8a-aeb4c25e2f70",
