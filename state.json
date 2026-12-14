@@ -552,12 +552,6 @@
    "venta": "2026-07-13T19:30:00+00:00",
    "venta_hora": true
   },
-  "effd54bd-1d3f-4d89-9f97-fe4af10124cc": {
-   "agotado": false,
-   "inicio": "2026-12-12T20:00:00+00:00",
-   "venta": "2026-02-26T11:00:00+00:00",
-   "venta_hora": false
-  },
   "f0a8d2d8-8a91-47ab-990c-a5ae19b1aa0a": {
    "agotado": false,
    "inicio": "2027-01-31T19:30:00+00:00",
