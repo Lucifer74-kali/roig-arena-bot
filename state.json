@@ -529,7 +529,7 @@
    "venta_hora": false
   },
   "e92901af-e85e-4e91-9675-bd8f03e1b120": {
-   "agotado": true,
+   "agotado": false,
    "inicio": "2027-02-27T20:00:00+00:00",
    "venta": "2026-07-09T10:00:00+00:00",
    "venta_hora": false
