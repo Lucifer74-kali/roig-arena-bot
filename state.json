@@ -67,7 +67,7 @@
    "venta_hora": true
   },
   "17fa2ad6-83ee-4880-8ec6-7eed8c2494fe": {
-   "agotado": false,
+   "agotado": true,
    "inicio": "2027-02-12T20:00:00+00:00",
    "venta": "2026-10-27T18:00:00+00:00",
    "venta_hora": false
@@ -343,7 +343,7 @@
    "venta_hora": false
   },
   "905c24eb-3166-4829-9b05-8492b2385e3a": {
-   "agotado": false,
+   "agotado": true,
    "inicio": "2027-02-13T20:00:00+00:00",
    "venta": "2026-10-06T10:00:00+00:00",
    "venta_hora": false
