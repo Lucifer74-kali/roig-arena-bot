@@ -784,20 +784,6 @@
    ],
    "n": "Barry B"
   },
-  "196b3dc9-7be6-4e03-b435-5e7d08576e70": {
-   "f": "2026-12-16T19:30:00+00:00",
-   "l": [
-    [
-     "📅 miércoles 16 dic 2026 a las 20:30 h",
-     ""
-    ],
-    [
-     "🗓️ Venta: miércoles 7 oct 2026 (hora no publicada)",
-     "2026-10-07T19:30:00+00:00"
-    ]
-   ],
-   "n": "Raya Real - Con Alegría"
-  },
   "19991eed-ab36-4705-84e9-fbff24385510": {
    "f": "2027-01-02T19:00:00+00:00",
    "l": [
@@ -1818,7 +1804,7 @@
      "2026-12-17T11:00:00+00:00"
     ]
    ],
-   "n": "Samuraï"
+   "n": "Samuraï - El rastro del Amarre"
   },
   "e2175373-ec9e-4648-b6ed-0f336319dcaf": {
    "f": "2028-04-26T18:30:00+00:00",
@@ -2031,7 +2017,6 @@
    "n": "Mil y Una Noches, 20 Conmigo Gira Despedida 2027 - Maki & María Artés"
   }
  },
- "lista_pend": "be9ab1e15c54",
  "notified": [
   "ann|0c4106e2-011c-4602-8991-daf4eabd66fd|2026-12-16T11:00:00+00:00",
   "ann|454413c4-eccf-4aa1-b55b-9f629fa17328|2026-12-17T16:00:00+00:00",
