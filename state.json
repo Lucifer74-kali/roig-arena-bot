@@ -138,6 +138,12 @@
    "venta": "2026-10-08T07:00:00+00:00",
    "venta_hora": false
   },
+  "359b0ce0-c1c9-456a-af6f-8786c5d0abb7": {
+   "agotado": false,
+   "inicio": "2027-07-20T19:00:00+00:00",
+   "venta": "2026-12-21T11:00:00+00:00",
+   "venta_hora": false
+  },
   "37360882-53ad-4d20-b955-fc0c8106f924": {
    "agotado": false,
    "inicio": "2027-01-29T20:00:00+00:00",
@@ -251,6 +257,12 @@
    "inicio": "2026-12-15T20:00:00+00:00",
    "venta": "2026-07-24T08:00:00+00:00",
    "venta_hora": true
+  },
+  "6684748c-5aed-4414-8f0c-5930dc319bf9": {
+   "agotado": false,
+   "inicio": "2027-04-10T19:00:00+00:00",
+   "venta": "2026-12-18T11:00:00+00:00",
+   "venta_hora": false
   },
   "693c22e9-8a22-4e83-8530-4df8fc308def": {
    "agotado": false,
@@ -2017,10 +2029,13 @@
    "n": "Mil y Una Noches, 20 Conmigo Gira Despedida 2027 - Maki & María Artés"
   }
  },
+ "lista_pend": "241ac5a4f64b",
  "notified": [
   "ann|0c4106e2-011c-4602-8991-daf4eabd66fd|2026-12-16T11:00:00+00:00",
+  "ann|359b0ce0-c1c9-456a-af6f-8786c5d0abb7|2026-12-21T11:00:00+00:00",
   "ann|454413c4-eccf-4aa1-b55b-9f629fa17328|2026-12-17T16:00:00+00:00",
   "ann|5dae00a6-7378-48b6-9415-bf66f27077e3|2026-12-17T11:00:00+00:00",
+  "ann|6684748c-5aed-4414-8f0c-5930dc319bf9|2026-12-18T11:00:00+00:00",
   "ann|e1852999-9890-4151-a4c7-52f7f767c323|2026-12-17T11:00:00+00:00",
   "ann|fd2dedba-08fa-4bd0-b52f-24443af6fff2|2026-12-15T11:00:00+00:00",
   "new|012bf2ac-6d8a-4452-ab8a-aeb4c25e2f70",
@@ -2048,6 +2063,7 @@
   "new|2f2ad30e-a1e4-4eb7-b454-7af824e855f9",
   "new|317605f7-9f79-489a-9880-63d6f1b4dc2d",
   "new|357daf2d-4a89-4e0b-a1c5-d949022cb2ff",
+  "new|359b0ce0-c1c9-456a-af6f-8786c5d0abb7",
   "new|37360882-53ad-4d20-b955-fc0c8106f924",
   "new|3913c37d-2c20-41f4-b3f6-57ad759a604f",
   "new|3be31436-87b4-4c33-bc48-5c3841ac2360",
@@ -2069,6 +2085,7 @@
   "new|5f3fcd2a-3285-4b53-9b2f-3345836bb164",
   "new|5fff2a90-2b6c-4ab7-98ce-b91334c67b2c",
   "new|60102c95-8a89-4b39-a999-1d9b59f0154e",
+  "new|6684748c-5aed-4414-8f0c-5930dc319bf9",
   "new|693c22e9-8a22-4e83-8530-4df8fc308def",
   "new|6ae6727f-4233-40c3-8df7-5652257f696c",
   "new|6e130be9-5876-4cd9-ac4d-29ffee43e0f6",
