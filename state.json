@@ -189,7 +189,7 @@
   "454413c4-eccf-4aa1-b55b-9f629fa17328": {
    "agotado": false,
    "inicio": "2027-03-05T20:00:00+00:00",
-   "venta": "2026-12-17T16:00:00+00:00",
+   "venta": "2026-12-17T04:00:00+00:00",
    "venta_hora": false
   },
   "47907f2b-ab8d-4064-bf73-81574fadf814": {
@@ -2057,6 +2057,7 @@
    "n": "Mil y Una Noches, 20 Conmigo Gira Despedida 2027 - Maki & María Artés"
   }
  },
+ "lista_pend": "f50a5a469a10",
  "notified": [
   "ann|0c4106e2-011c-4602-8991-daf4eabd66fd|2026-12-16T11:00:00+00:00",
   "ann|359b0ce0-c1c9-456a-af6f-8786c5d0abb7|2026-12-21T11:00:00+00:00",
