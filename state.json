@@ -72,12 +72,6 @@
    "venta": "2026-10-27T18:00:00+00:00",
    "venta_hora": false
   },
-  "196b3dc9-7be6-4e03-b435-5e7d08576e70": {
-   "agotado": false,
-   "inicio": "2026-12-16T19:30:00+00:00",
-   "venta": "2026-10-07T19:30:00+00:00",
-   "venta_hora": false
-  },
   "19991eed-ab36-4705-84e9-fbff24385510": {
    "agotado": false,
    "inicio": "2027-01-02T19:00:00+00:00",
