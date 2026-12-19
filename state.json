@@ -810,20 +810,6 @@
    ],
    "n": "Harry Sinfónico | 20:00h"
   },
-  "1ac69970-f7ab-4172-9435-3f1d78c1b961": {
-   "f": "2026-12-18T17:00:00+00:00",
-   "l": [
-    [
-     "📅 viernes 18 dic 2026 a las 18:00 h",
-     ""
-    ],
-    [
-     "🗓️ Venta: martes 30 jun 2026 (hora no publicada)",
-     "2026-06-30T15:00:00+00:00"
-    ]
-   ],
-   "n": "Japan Sound Quest"
-  },
   "1af75505-953c-489b-8c97-d353e91b3757": {
    "f": "2027-06-05T18:00:00+00:00",
    "l": [
@@ -1327,6 +1313,20 @@
     ]
    ],
    "n": "La Gira - Hakuna"
+  },
+  "7b6b86a2-5905-4fc9-906f-25d451471bcd": {
+   "f": "2027-02-28T11:30:00+00:00",
+   "l": [
+    [
+     "📅 domingo 28 feb 2027 a las 12:30 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: domingo 20 dic 2026 (hora no publicada)",
+     "2026-12-20T12:00:00+00:00"
+    ]
+   ],
+   "n": "RAMONETS"
   },
   "7f24b031-53da-47f0-b2df-ce6c03f2690f": {
    "f": "2027-05-10T18:00:00+00:00",
@@ -2071,7 +2071,6 @@
    "n": "Mil y Una Noches, 20 Conmigo Gira Despedida 2027 - Maki & María Artés"
   }
  },
- "lista_pend": "5463db303abc",
  "notified": [
   "ann|0c4106e2-011c-4602-8991-daf4eabd66fd|2026-12-16T11:00:00+00:00",
   "ann|359b0ce0-c1c9-456a-af6f-8786c5d0abb7|2026-12-21T11:00:00+00:00",
