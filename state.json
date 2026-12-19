@@ -300,6 +300,12 @@
    "venta": "2026-07-08T11:00:00+00:00",
    "venta_hora": false
   },
+  "7b6b86a2-5905-4fc9-906f-25d451471bcd": {
+   "agotado": false,
+   "inicio": "2027-02-28T11:30:00+00:00",
+   "venta": "2026-12-20T12:00:00+00:00",
+   "venta_hora": false
+  },
   "7f24b031-53da-47f0-b2df-ce6c03f2690f": {
    "agotado": true,
    "inicio": "2027-05-10T18:00:00+00:00",
@@ -2065,12 +2071,14 @@
    "n": "Mil y Una Noches, 20 Conmigo Gira Despedida 2027 - Maki & María Artés"
   }
  },
+ "lista_pend": "5463db303abc",
  "notified": [
   "ann|0c4106e2-011c-4602-8991-daf4eabd66fd|2026-12-16T11:00:00+00:00",
   "ann|359b0ce0-c1c9-456a-af6f-8786c5d0abb7|2026-12-21T11:00:00+00:00",
   "ann|454413c4-eccf-4aa1-b55b-9f629fa17328|2026-12-17T16:00:00+00:00",
   "ann|5dae00a6-7378-48b6-9415-bf66f27077e3|2026-12-17T11:00:00+00:00",
   "ann|6684748c-5aed-4414-8f0c-5930dc319bf9|2026-12-18T11:00:00+00:00",
+  "ann|7b6b86a2-5905-4fc9-906f-25d451471bcd|2026-12-20T12:00:00+00:00",
   "ann|e1852999-9890-4151-a4c7-52f7f767c323|2026-12-17T11:00:00+00:00",
   "ann|fd2dedba-08fa-4bd0-b52f-24443af6fff2|2026-12-15T11:00:00+00:00",
   "new|012bf2ac-6d8a-4452-ab8a-aeb4c25e2f70",
@@ -2129,6 +2137,7 @@
   "new|7876ea79-81e4-412f-a3ce-4c6df88808fb",
   "new|78d2fc7a-1c09-4b92-852c-ce1d02d6dfce",
   "new|7a790bb4-3bff-4ca5-b716-000d32a2f958",
+  "new|7b6b86a2-5905-4fc9-906f-25d451471bcd",
   "new|7f24b031-53da-47f0-b2df-ce6c03f2690f",
   "new|7ff8fae5-d805-4402-a8db-fb207db7fa23",
   "new|802a9fee-cd5c-4db8-9f28-d802efa4ab7a",
