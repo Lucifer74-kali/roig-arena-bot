@@ -1216,6 +1216,20 @@
    ],
    "n": "SB2 Tour Deluxe - Hecky"
   },
+  "69a1b53a-2710-4434-9bd3-0abf8e21ab57": {
+   "f": "2027-10-22T18:00:00+00:00",
+   "l": [
+    [
+     "📅 viernes 22 oct 2027 a las 20:00 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: lunes 21 dic 2026 (hora no publicada)",
+     "2026-12-21T11:00:00+00:00"
+    ]
+   ],
+   "n": "Raphael Tour 2027"
+  },
   "6ae6727f-4233-40c3-8df7-5652257f696c": {
    "f": "2027-11-19T19:00:00+00:00",
    "l": [
@@ -1664,20 +1678,6 @@
    ],
    "n": "Simply The Best - Tina Turner Tribute"
   },
-  "c07cfa44-2c18-44c0-a6b7-bae2393652f3": {
-   "f": "2026-12-19T16:00:00+00:00",
-   "l": [
-    [
-     "📅 sábado 19 dic 2026 a las 17:00 h",
-     ""
-    ],
-    [
-     "🗓️ Venta: jueves 27 ago 2026 (hora no publicada)",
-     "2026-08-27T19:30:00+00:00"
-    ]
-   ],
-   "n": "Festival Locos por la Música Valencia 2026"
-  },
   "c671512f-64ce-4d46-8c2d-b48529114ab1": {
    "f": "2027-01-01T18:30:00+00:00",
    "l": [
@@ -2071,7 +2071,6 @@
    "n": "Mil y Una Noches, 20 Conmigo Gira Despedida 2027 - Maki & María Artés"
   }
  },
- "lista_pend": "bed8c38b2e7b",
  "notified": [
   "ann|0c4106e2-011c-4602-8991-daf4eabd66fd|2026-12-16T11:00:00+00:00",
   "ann|359b0ce0-c1c9-456a-af6f-8786c5d0abb7|2026-12-21T11:00:00+00:00",
