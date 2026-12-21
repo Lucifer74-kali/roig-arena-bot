@@ -760,6 +760,20 @@
    ],
    "n": "Nil Moliner"
   },
+  "161512f5-0b09-48cf-97cf-6611e5a030d7": {
+   "f": "2027-06-24T19:00:00+00:00",
+   "l": [
+    [
+     "📅 jueves 24 jun 2027 a las 21:00 h · Sala Auditorio",
+     ""
+    ],
+    [
+     "🗓️ Venta: martes 22 dic 2026 (hora no publicada)",
+     "2026-12-22T17:30:00+00:00"
+    ]
+   ],
+   "n": "Los Planetas"
+  },
   "174deb4d-d27d-46b1-8553-b51428503b1a": {
    "f": "2027-04-24T19:00:00+00:00",
    "l": [
@@ -2091,7 +2105,6 @@
    "n": "Mil y Una Noches, 20 Conmigo Gira Despedida 2027 - Maki & María Artés"
   }
  },
- "lista_pend": "6671bb9ba76d",
  "notified": [
   "ann|0c4106e2-011c-4602-8991-daf4eabd66fd|2026-12-16T11:00:00+00:00",
   "ann|161512f5-0b09-48cf-97cf-6611e5a030d7|2026-12-22T17:30:00+00:00",
