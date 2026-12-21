@@ -914,6 +914,20 @@
    ],
    "n": "Anunciado en Televisión - Pignoise"
   },
+  "34e6aa6c-437e-4a05-a08e-f0ffa21da170": {
+   "f": "2027-07-01T19:00:00+00:00",
+   "l": [
+    [
+     "📅 jueves 1 jul 2027 a las 21:00 h",
+     ""
+    ],
+    [
+     "🗓️ Venta: miércoles 23 dic 2026 (hora no publicada)",
+     "2026-12-23T11:00:00+00:00"
+    ]
+   ],
+   "n": "John Fogerty"
+  },
   "357daf2d-4a89-4e0b-a1c5-d949022cb2ff": {
    "f": "2027-01-24T19:30:00+00:00",
    "l": [
@@ -2077,7 +2091,6 @@
    "n": "Mil y Una Noches, 20 Conmigo Gira Despedida 2027 - Maki & María Artés"
   }
  },
- "lista_pend": "eeb0fb522086",
  "notified": [
   "ann|0c4106e2-011c-4602-8991-daf4eabd66fd|2026-12-16T11:00:00+00:00",
   "ann|34e6aa6c-437e-4a05-a08e-f0ffa21da170|2026-12-23T11:00:00+00:00",
